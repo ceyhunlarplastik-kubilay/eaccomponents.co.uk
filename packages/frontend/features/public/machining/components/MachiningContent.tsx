@@ -25,10 +25,10 @@ export function MachiningContent() {
 
             {/* HERO */}
             <PageHero
-                title="Talaşlı İmalat"
+                title="Machining"
                 breadcrumbs={[
-                    { label: "Ana Sayfa", href: "/" },
-                    { label: "Hizmetler" },
+                    { label: "Home", href: "/" },
+                    { label: "Services" },
                 ]}
             />
             {/* ================= 1. BLOCK ================= */}
@@ -44,14 +44,14 @@ export function MachiningContent() {
                         className="space-y-4"
                     >
                         <h4 className="text-xl font-semibold text-[var(--color-brand)]">
-                            Hizmetler
+                            Services
                         </h4>
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900 -mt-4">
-                            Talaşlı İmalat Nedir?
+                            What is Machining?
                         </h2>
 
                         <p className="text-muted-foreground leading-relaxed">
-                            Talaşlı imalat, metal ve diğer malzemelerin işlenmesinde kullanılan bir üretim yöntemidir. Bu yöntem, genellikle metal parçaların şekillendirilmesi ve işlenmesi için kullanılır ve metal talaşı üretir. Talaşlı imalat, çeşitli alt süreçleri içerir ve genellikle tornalama, frezeleme, delme, taşlama gibi işlemleri kapsar.
+                            Machining is a production method used in the processing of metal and other materials. This method is generally used for shaping and machining metal parts and produces metal chips. Machining includes various sub-processes and generally covers operations such as turning, milling, drilling, grinding.
                         </p>
                     </motion.div>
 
@@ -65,7 +65,7 @@ export function MachiningContent() {
                     >
                         <Image
                             src="/logos/machining-1.png"
-                            alt="Talaşlı İmalat"
+                            alt="Machining"
                             fill
                             className="object-cover"
                         />
@@ -87,7 +87,7 @@ export function MachiningContent() {
                     >
                         <Image
                             src="/logos/machining-2.jpg"
-                            alt="Talaşlı İmalat"
+                            alt="Machining"
                             fill
                             className="object-cover"
                         />
@@ -106,12 +106,12 @@ export function MachiningContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Tornalama:
+                                    Turning:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Tornalama işlemi, bir malzemenin dönen bir mil üzerindeki bir torna tezgahında döndürülerek, kesici bir takımın malzeme üzerinde şekil oluşturmasını sağlar. Bu yöntem genellikle silindirik parçaların üretilmesinde kullanılır.
+                                The turning process involves turning a material on a lathe on a rotating spindle, allowing a cutting tool to form a shape on the material. This method is generally used to produce cylindrical parts.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -119,12 +119,12 @@ export function MachiningContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Frezeleme:
+                                    Milling:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Frezeleme, bir malzemenin üzerinde dönen bir kesici takımın, istenilen şekli oluşturması için malzeme üzerine sabitlenmiş bir tezgah üzerinde hareket etmesini içerir. Bu yöntem, düz yüzeylerin, olukların ve kompleks şekillerin üretilmesinde yaygın olarak kullanılır.
+                                Milling involves the movement of a rotating cutting tool on a workbench fixed on a material to create the desired shape. This method is widely used to produce flat surfaces, grooves and complex shapes.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -132,12 +132,12 @@ export function MachiningContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Delme:
+                                    Drilling:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Delme işlemi, malzeme üzerine delik açmak için kullanılır. Delme işleminde, genellikle dönen bir matkap ucu kullanılarak malzeme üzerinde delikler açılır.
+                                Drilling is used to make holes in the material. In drilling, holes are drilled into the material, usually using a rotating drill bit.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -145,12 +145,12 @@ export function MachiningContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Taşlama:
+                                    Grinding:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Taşlama, malzemenin yüzeyini düzeltmek, parlatmak veya belirli bir tolerans içinde şekillendirmek için kullanılır. Taşlama işlemi, genellikle hassas parçaların üretiminde ve yüzey kalitesinin iyileştirilmesinde önemli bir rol oynar.
+                                Grinding is used to smooth, polish or shape the surface of material within a certain tolerance. The grinding process often plays an important role in the production of precision parts and the improvement of surface quality.
                             </p>
                         </div>
                     </motion.div>

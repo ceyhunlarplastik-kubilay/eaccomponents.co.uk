@@ -2,21 +2,21 @@ export const serviceItems = [
     {
         title: "R&D and Prototyping",
         description: "Custom plastic product design for your needs.",
-        href: "/arge-ve-prototipleme"
+        href: "/rd-and-prototyping"
     },
     {
         title: "3D Printing and Scanning",
         description: "Special prices for our corporate customers.",
-        href: "/3d-baski-ve-tarama"
+        href: "/3d-printing-ve-scanning"
     },
     {
         title: "Machining",
         description: "Fast and reliable delivery services.",
-        href: "/talasli-imalat"
+        href: "/machining"
     },
     {
         title: "Mass Production",
         description: "Project-based technical consulting services.",
-        href: "/seri-uretim"
+        href: "/mass-production"
     },
 ];

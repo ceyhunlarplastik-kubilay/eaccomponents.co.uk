@@ -699,7 +699,7 @@ function SearchableStepSelect({
                         />
                         <CommandList className="max-h-[200px]">
                             <CommandEmpty className="py-4 text-center text-sm text-muted-foreground">
-                                Sonuç bulunamadı.
+                                No results found.
                             </CommandEmpty>
                             <CommandGroup>
                                 {options.map((opt) => (

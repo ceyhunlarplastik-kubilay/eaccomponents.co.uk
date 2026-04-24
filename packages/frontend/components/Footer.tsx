@@ -107,7 +107,7 @@ export function Footer() {
                         <ul className="space-y-1.5 text-white/70">
                             <li>
                                 <Link
-                                    href="/arge-ve-prototipleme"
+                                    href="/rd-and-prototyping"
                                     className="hover:text-[var(--color-brand)]"
                                 >
                                     Ar-Ge ve Prototipleme
@@ -115,7 +115,7 @@ export function Footer() {
                             </li>
                             <li>
                                 <Link
-                                    href="/3d-baski-ve-tarama"
+                                    href="/3d-printing-ve-scanning"
                                     className="hover:text-[var(--color-brand)]"
                                 >
                                     3D Baskı ve Tarama
@@ -123,7 +123,7 @@ export function Footer() {
                             </li>
                             <li>
                                 <Link
-                                    href="/talasli-imalat"
+                                    href="/machining"
                                     className="hover:text-[var(--color-brand)]"
                                 >
                                     Talaşlı İmalat
@@ -131,7 +131,7 @@ export function Footer() {
                             </li>
                             <li>
                                 <Link
-                                    href="/seri-uretim"
+                                    href="/mass-production"
                                     className="hover:text-[var(--color-brand)]"
                                 >
                                     Seri Üretim
@@ -150,7 +150,7 @@ export function Footer() {
                             {data?.slice(0, 5).map((category) => (
                                 <li key={category.id}>
                                     <Link
-                                        href={`/urun-kategori/${category.slug}`}
+                                        href={`/product-category/${category.slug}`}
                                         className="flex items-center justify-center gap-2 lg:justify-start hover:text-white transition"
                                     >
                                         {/* CODE */}

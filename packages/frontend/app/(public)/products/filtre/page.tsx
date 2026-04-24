@@ -31,7 +31,7 @@ export default async function Page({ searchParams }: any) {
             breadcrumbs = [
                 { label: "Ana Sayfa", href: "/" },
                 { label: "Ürün Kategorileri", href: "/urunler" },
-                { label: selectedCategory.name, href: `/urun-kategori/${selectedCategory.slug}` },
+                { label: selectedCategory.name, href: `/product-category/${selectedCategory.slug}` },
                 { label: "Filtreleme" }
             ];
         }

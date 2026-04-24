@@ -5,11 +5,11 @@ import { SustainabilityImpact } from "@/features/public/sustainability/component
 import { SustainabilityEnergy } from "@/features/public/sustainability/components/SustainabilityEnergy";
 
 export const metadata: Metadata = {
-    title: "Sustainability | EAC Components",
+    title: "Sustainability",
     description:
         "EAC Components sustainable production and eco-friendly approach.",
     openGraph: {
-        title: "Sustainability | EAC Components",
+        title: "Sustainability",
         description:
             "EAC Components sustainable production and eco-friendly approach.",
         type: "website",

@@ -20,7 +20,8 @@ export default function AboutContent() {
                     </span>
 
                     <h2 className="mt-2 text-3xl md:text-4xl font-bold text-neutral-900">
-                        Global Success and Innovative Production
+                        {/* Global Success and Innovative Production */}
+                        About Us
                     </h2>
                 </motion.div>
 
@@ -42,7 +43,8 @@ export default function AboutContent() {
                         }}
                         className="text-lg font-medium text-neutral-900"
                     >
-                        At EAC Components, we laid our foundation and expanded our reach to the global market. Since 2001, we have distinguished ourselves in the production of fastening components and accessories, providing services worldwide.
+                        {/* At EAC Components, we laid our foundation and expanded our reach to the global market. Since 2001, we have distinguished ourselves in the production of fastening components and accessories, providing services worldwide. */}
+                        EAC Components UK, together with its three sister companies in Turkey, are a family run group, manufacturing and distributing a vast range of plastic, rubber and metal components and accessories.
                     </motion.p>
 
                     <motion.p
@@ -52,7 +54,8 @@ export default function AboutContent() {
                         }}
                         className="text-muted-foreground"
                     >
-                        With our advancing production technologies and continuously expanding product range, we serve 15 different industries including furniture, automotive, medical, defense, construction, electronics, food, and occupational safety.
+                        {/* With our advancing production technologies and continuously expanding product range, we serve 15 different industries including furniture, automotive, medical, defense, construction, electronics, food, and occupational safety. */}
+                        At our modern factories in Turkey we currently manufacture around 30 000 products and distribute them all over the world. Our products are used in equipment manufacturing, automotives, industrial electronics, fabrication, medical devices, renewable energy, production machinery, construction, agriculture and many emerging industries. EAC Components UK offers easy access to these and also custom made products to our UK customers.
                     </motion.p>
 
                     <motion.p
@@ -62,10 +65,11 @@ export default function AboutContent() {
                         }}
                         className="text-muted-foreground"
                     >
-                        In this process, we associate EAC Components with qualities such as advanced technology, production excellence, timely delivery, and high quality. We are committed to maintaining our mission of achieving flawless customer satisfaction and upholding universal values without compromise.
+                        {/* In this process, we associate EAC Components with qualities such as advanced technology, production excellence, timely delivery, and high quality. We are committed to maintaining our mission of achieving flawless customer satisfaction and upholding universal values without compromise. */}
+                        Our mission is to offer unbeatable value for money, a tailored technical service and a highly efficient manufacturing, making us one of the leading component and accessories providers in the UK.
                     </motion.p>
 
-                    <motion.p
+                    {/* <motion.p
                         variants={{
                             hidden: { opacity: 0, y: 20 },
                             visible: { opacity: 1, y: 0 },
@@ -83,7 +87,7 @@ export default function AboutContent() {
                         className="text-muted-foreground"
                     >
                         By utilizing plastic, bakelite, rubber, and metal raw materials at the highest level of efficiency, we offer a wide range of products at our renewable energy-based production facilities. We take pride in meeting the functional and aesthetic needs of various sectors through our extensive product diversity.
-                    </motion.p>
+                    </motion.p> */}
                 </motion.div>
 
                 {/* IMAGE (ALTA) */}

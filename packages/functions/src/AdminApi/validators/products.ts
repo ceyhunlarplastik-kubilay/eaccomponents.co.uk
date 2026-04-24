@@ -167,6 +167,7 @@ export const createProductAssetUploadValidator = validatorWrapper(
                 "PRIMARY",
                 "ANIMATION",
                 "GALLERY",
+                "CATALOG_COVER",
                 "DOCUMENT",
                 "TECHNICAL_DRAWING",
                 "MODEL_3D",

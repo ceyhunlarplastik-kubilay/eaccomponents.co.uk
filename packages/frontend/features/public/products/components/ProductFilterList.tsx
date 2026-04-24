@@ -46,10 +46,10 @@ export default function ProductFilterList({
         return (
             <div className="rounded-3xl border border-dashed border-neutral-200 bg-neutral-50 px-6 py-16 text-center">
                 <p className="text-lg font-semibold text-neutral-900">
-                    Sonuç bulunamadı
+                    No results found
                 </p>
                 <p className="mt-2 text-sm text-neutral-500">
-                    Filtreleri azaltmayı deneyin
+                    Try reducing the filters
                 </p>
             </div>
         )
@@ -65,10 +65,10 @@ export default function ProductFilterList({
             <div className="flex items-center justify-between rounded-2xl border px-4 py-3">
                 <div>
                     <p className="text-sm font-medium">
-                        {meta?.total} ürün bulundu
+                        {meta?.total} products found
                     </p>
                     <p className="text-xs text-neutral-500">
-                        Sayfa başına {meta?.limit}
+                        {meta?.limit} products per page
                     </p>
                 </div>
             </div>

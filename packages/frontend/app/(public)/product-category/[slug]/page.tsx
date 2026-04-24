@@ -21,16 +21,16 @@ export async function generateMetadata(
     if (!category) return {}
 
     return {
-        title: `${category.name} | Ceyhunlar Plastik`,
-        description: `${category.name} ürün grubunu inceleyin.`,
+        title: `${category.name}`,
+        description: `${category.name} product group`,
         openGraph: {
             title: category.name,
-            description: `${category.name} ürün grubu`,
+            description: `${category.name} product group`,
             type: "website",
-            url: `https://ceyhunlarplastik.com.tr/urun-kategori/${category.slug}`,
+            url: `https://eaccomponents.co.uk/product-category/${category.slug}`,
         },
         alternates: {
-            canonical: `https://ceyhunlarplastik.com.tr/urun-kategori/${category.slug}`,
+            canonical: `https://eaccomponents.co.uk/product-category/${category.slug}`,
         },
     }
 }
@@ -83,7 +83,7 @@ export default async function CategoryPage(
                         attributes={filteredAttributes}
                         hideCategoryFilter
                         fixedCategorySlug={category.slug}
-                        basePath={`/urun-kategori/${category.slug}`}
+                        basePath={`/product-category/${category.slug}`}
                     />
 
                     {/* <div className="mt-4">
@@ -103,7 +103,7 @@ export default async function CategoryPage(
                 <section className="col-span-9">
                     <ProductFilterList
                         fixedCategorySlug={category.slug}
-                        basePath={`/urun-kategori/${category.slug}`}
+                        basePath={`/product-category/${category.slug}`}
                     />
                 </section>
             </section>

@@ -7,6 +7,10 @@ import { useRef } from "react";
 // import { useCategories } from "@/hooks/categories/useCategory";
 import { useCategories } from "@/features/public/categories/hooks/useCategories";
 import { MotionMarquee } from "@/components/ui/MotionMarquee";
+import {
+    getCategoryAnimationImage,
+    getCategoryPrimaryImage,
+} from "@/features/public/categories/utils/getPrimaryImage";
 
 export function ProductsSection() {
     const containerRef = useRef<HTMLDivElement>(null);
@@ -17,7 +21,20 @@ export function ProductsSection() {
 
     const y = useTransform(scrollYProgress, [0, 1], ["-20%", "20%"]);
 
-    const { data: categories, isLoading, error } = useCategories();
+    const { data: categories } = useCategories();
+    const categoriesWithPrimary = (categories ?? [])
+        .map((category) => {
+            const primary = getCategoryPrimaryImage(category);
+            if (!primary) return null;
+            return {
+                id: category.id,
+                slug: category.slug,
+                name: category.name,
+                primary,
+                animation: getCategoryAnimationImage(category) ?? undefined,
+            };
+        })
+        .filter((item): item is NonNullable<typeof item> => Boolean(item));
 
     return (
         <section
@@ -52,13 +69,14 @@ export function ProductsSection() {
                 <div className="space-y-6 w-full max-w-7xl mx-auto">
                     {/* Row 1: Right */}
                     <MotionMarquee speed={60} direction="right" gap="gap-4">
-                        {categories?.slice(0, 6).map((item, i) => (
+                        {categoriesWithPrimary.slice(0, 6).map((item) => (
                             <MarqueeItem
                                 key={`row1-${item.id}`}
                                 item={{
-                                    href: `/urun-kategori/${item.slug}`,
+                                    href: `/product-category/${item.slug}`,
                                     title: item.name,
-                                    src: `/categories/img/${item.code}.jpg`,
+                                    src: item.primary,
+                                    animatedSrc: item.animation,
                                 }}
                             />
                         ))}
@@ -66,13 +84,14 @@ export function ProductsSection() {
 
                     {/* Row 2: Left (Reverse) */}
                     <MotionMarquee speed={50} direction="left" gap="gap-4">
-                        {categories?.slice(3, 9).map((item, i) => (
+                        {categoriesWithPrimary.slice(3, 9).map((item) => (
                             <MarqueeItem
                                 key={`row2-${item.id}`}
                                 item={{
-                                    href: `/urun-kategori/${item.slug}`,
+                                    href: `/product-category/${item.slug}`,
                                     title: item.name,
-                                    src: `/categories/img/${item.code}.jpg`,
+                                    src: item.primary,
+                                    animatedSrc: item.animation,
                                 }}
                             />
                         ))}
@@ -80,13 +99,14 @@ export function ProductsSection() {
 
                     {/* Row 3: Right */}
                     <MotionMarquee speed={55} direction="right" gap="gap-4">
-                        {categories?.slice(6, 12).map((item, i) => (
+                        {categoriesWithPrimary.slice(6, 12).map((item) => (
                             <MarqueeItem
                                 key={`row3-${item.id}`}
                                 item={{
-                                    href: `/urun-kategori/${item.slug}`,
+                                    href: `/product-category/${item.slug}`,
                                     title: item.name,
-                                    src: `/categories/img/${item.code}.jpg`,
+                                    src: item.primary,
+                                    animatedSrc: item.animation,
                                 }}
                             />
                         ))}
@@ -100,7 +120,7 @@ export function ProductsSection() {
 function MarqueeItem({
     item,
 }: {
-    item: { href: string; src: string; title: string };
+    item: { href: string; src: string; title: string; animatedSrc?: string };
 }) {
     return (
         <Link
@@ -113,6 +133,15 @@ function MarqueeItem({
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
             />
+            {item.animatedSrc && (
+                <Image
+                    src={item.animatedSrc}
+                    alt={`${item.title} animation`}
+                    fill
+                    unoptimized
+                    className="object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                />
+            )}
             {/* Card Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent opacity-70 group-hover:opacity-90 transition-opacity" />
 

@@ -385,7 +385,7 @@ export default function ProductAssistantModal({ attributes }: Props) {
                                                 placeholder="Kullanım alanı ara..."
                                             />
                                             <CommandList>
-                                                <CommandEmpty>Sonuç bulunamadı.</CommandEmpty>
+                                                <CommandEmpty>No results found.</CommandEmpty>
                                                 <CommandGroup>
                                                     <ScrollArea className="h-[280px]">
                                                         {filteredUsageAreas.map((value) => {

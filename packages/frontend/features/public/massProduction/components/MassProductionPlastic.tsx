@@ -32,18 +32,18 @@ export function MassProductionPlastic() {
                         className="space-y-4"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            Seri Üretim
+                            Mass Production
                         </h2>
-                        <h4 className="text-xl font-semibold text-[var(--color-brand)] -mt-4">
-                            Plastik Enjeksiyon
+                        <h4 className="text-xl font-semibold text-[var(--color-brand-blue)] -mt-4">
+                            Plastic
                         </h4>
 
-                        <p className="text-muted-foreground leading-relaxed">
-                            Plastik enjeksiyon, seri üretimde en yaygın kullanılan yöntemlerden biridir. Eritilmiş plastiğin kalıba yüksek basınçla enjekte edilmesiyle gerçekleştirilen bu süreç, hızlı, tekrarlanabilir ve maliyet açısından verimli bir üretim sağlar.
+                        <p className="leading-relaxed">
+                            Mass manufacturing generally refers to the large-scale production of products, and this process continues along industrial production lines and specialized machines. Plastic converting is a widely used mass manufacturing method, especially for large-volume plastic part production.
                         </p>
-                        <p className="text-muted-foreground leading-relaxed">Yüksek hassasiyetle üretilen parçalar, otomotiv, beyaz eşya, elektronik, medikal ve ambalaj gibi birçok sektörde kullanılmaktadır.</p>
-                        <p className="text-muted-foreground leading-relaxed">Kalıp tasarımındaki çeşitlilik sayesinde çok karmaşık formlar üretilebilmekte ve aynı anda binlerce parça seri olarak elde edilebilmektedir.</p>
-                        <p className="text-muted-foreground leading-relaxed">Dayanıklılık, esneklik ve düşük maliyet avantajları sayesinde plastik enjeksiyon, endüstride vazgeçilmez bir imalat yöntemidir.</p>
+                        <p className="leading-relaxed">Plastic Injection Molding: Plastic molding mass manufacturing provides a fast, economical, efficient, and repeatable manufacturing process. This Process is used to manufacture a wide variety of plastic products used in many industries, such as automotive</p>
+                        {/* <p className="text-muted-foreground leading-relaxed">Kalıp tasarımındaki çeşitlilik sayesinde çok karmaşık formlar üretilebilmekte ve aynı anda binlerce parça seri olarak elde edilebilmektedir.</p>
+                        <p className="text-muted-foreground leading-relaxed">Dayanıklılık, esneklik ve düşük maliyet avantajları sayesinde plastik enjeksiyon, endüstride vazgeçilmez bir imalat yöntemidir.</p> */}
                     </motion.div>
 
                     {/* IMAGE */}

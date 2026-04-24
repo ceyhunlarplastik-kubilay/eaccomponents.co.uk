@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useCategories } from "@/features/public/categories/hooks/useCategories";
@@ -14,7 +15,14 @@ import { CatalogRequestDialog } from "@/components/dialogs/CatalogRequestDialog"
 import { MailDialog } from "@/components/dialogs/MailDialog";
 
 export function Footer() {
-    const { data, isLoading, error } = useCategories();
+    const { data } = useCategories();
+    const [mounted, setMounted] = useState(false);
+
+    useEffect(() => {
+        setMounted(true);
+    }, []);
+
+    const categories = mounted ? (data?.slice(0, 5) ?? []) : [];
 
     return (
         <footer className="bg-[#1f2428] text-white/80">
@@ -100,7 +108,7 @@ export function Footer() {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="#" className="hover:text-[var(--color-brand-blue)]">
+                                <Link href="/contact" className="hover:text-[var(--color-brand-blue)]">
                                     Contact
                                 </Link>
                             </li>
@@ -113,7 +121,7 @@ export function Footer() {
                         <ul className="space-y-1.5 text-white/70">
                             <li>
                                 <Link
-                                    href="/arge-ve-prototipleme"
+                                    href="/rd-and-prototyping"
                                     className="hover:text-[var(--color-brand-blue)]"
                                 >
                                     R&D and Prototyping
@@ -121,7 +129,7 @@ export function Footer() {
                             </li>
                             <li>
                                 <Link
-                                    href="/3d-baski-ve-tarama"
+                                    href="/3d-printing-ve-scanning"
                                     className="hover:text-[var(--color-brand-blue)]"
                                 >
                                     3D Printing and Scanning
@@ -129,7 +137,7 @@ export function Footer() {
                             </li>
                             <li>
                                 <Link
-                                    href="/talasli-imalat"
+                                    href="/machining"
                                     className="hover:text-[var(--color-brand-blue)]"
                                 >
                                     Machining
@@ -137,7 +145,7 @@ export function Footer() {
                             </li>
                             <li>
                                 <Link
-                                    href="/seri-uretim"
+                                    href="/mass-production"
                                     className="hover:text-[var(--color-brand-blue)]"
                                 >
                                     Mass Production
@@ -153,10 +161,10 @@ export function Footer() {
                         </h4>
 
                         <ul className="space-y-1.5 text-white/70 w-full">
-                            {data?.slice(0, 5).map((category) => (
+                            {categories.map((category) => (
                                 <li key={category.id}>
                                     <Link
-                                        href={`/urun-kategori/${category.slug}`}
+                                        href={`/product-category/${category.slug}`}
                                         className="flex items-center justify-center gap-2 lg:justify-start hover:text-[var(--color-brand-blue)] transition"
                                     >
                                         {/* CODE */}
@@ -172,7 +180,7 @@ export function Footer() {
 
                             <li className="pt-1 text-center lg:text-left">
                                 <Link
-                                    href="/urunler"
+                                    href="/products"
                                     className="text-white/50 hover:text-white transition"
                                 >
                                     View All Products

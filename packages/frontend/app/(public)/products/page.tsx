@@ -5,7 +5,7 @@ import { PageHero } from "@/components/sections/PageHero"
 import { CategoryCard } from "@/components/navigation/CategoryCard"
 
 export const metadata: Metadata = {
-    title: "Products | EAC Components",
+    title: "Products",
     description:
         "Explore EAC Components product categories. Bakelite handles, plastic products, and more.",
     alternates: {
@@ -21,10 +21,10 @@ export default async function ProductsPage() {
         <main>
 
             <PageHero
-                title="Ürün Kategorileri"
+                title="Product Categories"
                 breadcrumbs={[
-                    { label: "Ana Sayfa", href: "/" },
-                    { label: "Ürün Kategorileri" }
+                    { label: "Home", href: "/" },
+                    { label: "Product Categories" }
                 ]}
             />
 
@@ -53,7 +53,8 @@ export default async function ProductsPage() {
                             <CategoryCard
                                 title={category.name}
                                 code={category.code}
-                                href={`/urun-kategori/${category.slug}`}
+                                /* href={`/product-category/${category.slug}`} */
+                                href={`/catalogs`}
                                 imageStatic={category.assets?.find(a => a.role === "PRIMARY")?.url ?? "/placeholder.webp"}
                                 imageAnimated={category.assets?.find(a => a.role === "ANIMATION")?.url}
                             >

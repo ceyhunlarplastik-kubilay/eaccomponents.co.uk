@@ -1,8 +1,8 @@
 "use client";
 
 import { EacLogo } from "@/components/navigation/EacLogo";
+import { MobileHamburgerButton } from "@/components/navigation/MobileHamburgerButton";
 // import { NavigationGroup } from "@/components/navigation/NavigationGroup";
-import { NavigationContactButton } from "@/components/navigation/NavigationContactButton";
 
 export const NavigationHeader = ({
     isVisible,
@@ -30,6 +30,9 @@ export const NavigationHeader = ({
 
                 {/* RIGHT ACTIONS - Placeholder for future use (e.g. Search, Cart, Login) */}
                 {/* <NavigationContactButton setMobileOpen={setMobileOpen} /> */}
+                <div className="lg:hidden">
+                    <MobileHamburgerButton setMobileOpen={setMobileOpen} />
+                </div>
             </div>
         </header>
     );

@@ -25,10 +25,10 @@ export function DContent() {
 
             {/* HERO */}
             <PageHero
-                title="3D Baskı ve Tarama"
+                title="3D Printing and Scanning"
                 breadcrumbs={[
-                    { label: "Ana Sayfa", href: "/" },
-                    { label: "Hizmetler" },
+                    { label: "Home", href: "/" },
+                    { label: "Services" },
                 ]}
             />
             {/* ================= 1. BLOCK ================= */}
@@ -44,11 +44,11 @@ export function DContent() {
                         className="space-y-5"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            3D Baskı
+                            3D Printing
                         </h2>
 
                         <p className="text-muted-foreground leading-relaxed">
-                            3D baskı, üç boyutlu nesnelerin katman katman inşa edildiği bir üretim teknolojisidir. Bu teknoloji, bilgisayar destekli tasarım (CAD) yazılımı kullanılarak oluşturulan dijital modelleri fiziksel objelere dönüştürmek için kullanılır. 3D baskı ayrıca “katmanlı imalat” veya “hızlı prototipleme” olarak da bilinir.
+                            3D printing is a manufacturing technology in which three-dimensional objects are built layer by layer. This technology is used to convert digital models created using computer-aided design (CAD) software into physical objects. 3D printing is also known as “additive manufacturing” or “rapid prototyping”.
                         </p>
                     </motion.div>
 
@@ -103,12 +103,12 @@ export function DContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Çalışma Prensibi:
+                                    Working Principle:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                3D baskı, bir nesneyi oluşturmak için materyalin katmanlar halinde bir araya getirilmesini sağlar. Bu katmanlar, dijital bir tasarım dosyasından alınan bilgilerle oluşturulur.
+                                3D printing allows you to create a three-dimensional object by assembling materials layer by layer. These layers are created using information from a digital design file.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -116,12 +116,12 @@ export function DContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Malzemeler:
+                                    Materials:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                3D baskıda kullanılan malzemeler geniş bir yelpazeye sahiptir. Plastik, metal, seramik, reçine ve hatta biyolojik materyaller gibi farklı malzemeler kullanılabilir. Malzame seçimi, nesnenin kullanım amacına ve tasarım gereksinimlerine bağlıdır.
+                                3D printing uses a wide range of materials. Different materials such as plastic, metal, ceramic, resin and even biological materials can be used. The choice of material depends on the intended use and design requirements of the object.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -129,12 +129,12 @@ export function DContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Uygulama Alanları:
+                                    Application Areas:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                3D baskı, prototip geliştirme, üretim, tıp, eğitim, inşaat, moda ve bir dizi diğer endüstriyel sektörlerde kullanılır. Özellikle, özel ve karmaşık parçaların hızlı üretimi ve prototiplemenin yanı sıra kişiselleştirilmiş ürünlerin üretimi için popülerdir.
+                                3D printing is used in prototyping, manufacturing, medicine, education, construction, fashion and a range of other industrial sectors. It is particularly popular for the rapid production of custom and complex parts and for prototyping, as well as for the production of personalized products.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -142,12 +142,12 @@ export function DContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Hızlı Prototipleme:
+                                    Rapid Prototyping:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                3D baskı, tasarımların hızlı bir şekilde fiziksel prototiplere dönüştürülmesine olanak tanır. Bu, ürün geliştirme sürecini hızlandırabilir ve maliyetleri düşürebilir.
+                                3D printing allows you to quickly turn designs into physical prototypes. This can speed up the product development process and reduce costs.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -155,12 +155,12 @@ export function DContent() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Sürdürülebilirlik:
+                                    Sustainability:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                3D baskı, malzame israfını en aza indirme potansiyeli taşır. Geleneksel üretim yöntemlerinden farklı olarak, sadece gerekli malzemenin kullanılmasına olanak tanır.
+                                3D printing has the potential to minimize material waste. Unlike traditional manufacturing methods, it allows only the necessary material to be used.
                             </p>
                         </div>
                     </motion.div>
@@ -177,7 +177,7 @@ export function DContent() {
                         viewport={{ once: true }}
                         className="text-xl md:text-lg font-medium text-[var(--color-brand)] leading-relaxed"
                     >
-                        ARGE ve prototip geliştirme süreçleri, bir organizasyonun sürdürülebilirliğini sağlamak, rekabet avantajı elde etmek ve müşteri ihtiyaçlarına daha iyi yanıt verebilmek için önemli araçlardır. İyi planlanmış ARGE ve etkili prototip geliştirme süreçleri, bir şirketin büyümesine ve başarılı olmasına katkıda bulunabilir.
+                        R&D and prototyping processes are important tools for an organization to ensure its sustainability, gain a competitive advantage, and better respond to customer needs. Well-planned R&D and effective prototyping processes can contribute to a company's growth and success.
                     </motion.p>
                 </div>
             </section>

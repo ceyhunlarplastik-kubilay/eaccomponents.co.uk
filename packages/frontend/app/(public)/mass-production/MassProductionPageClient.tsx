@@ -10,21 +10,21 @@ import { MassProductionRubber } from "@/features/public/massProduction/component
 import { MassProductionBakalite } from "@/features/public/massProduction/components/MassProductionBakalite";
 import { cn } from "@/lib/utils";
 
-export default function MassProductionPage() {
+export function MassProductionPageClient() {
     const [activeTab, setActiveTab] = useState("metal");
 
     const tabs = [
-        { id: "metal", label: "Sac Metal" },
-        { id: "plastic", label: "Plastik Enjeksiyon" },
-        { id: "rubber", label: "Kauçuk" },
-        { id: "bakelite", label: "Bakalit" },
+        { id: "metal", label: "Metal" },
+        { id: "plastic", label: "Plastic" },
+        { id: "rubber", label: "Rubber" },
+        { id: "bakelite", label: "Bakalite" },
     ];
 
     const [showScrollTop, setShowScrollTop] = useState(false);
 
     useEffect(() => {
         const handleScroll = () => {
-            const sectionIds = tabs.map(t => t.id);
+            const sectionIds = tabs.map((t) => t.id);
             // Current scroll position + offset for sticky header
             const scrollPosition = window.scrollY + 200;
 
@@ -60,7 +60,7 @@ export default function MassProductionPage() {
 
             window.scrollTo({
                 top: offsetPosition,
-                behavior: "smooth"
+                behavior: "smooth",
             });
             setActiveTab(id);
         }
@@ -69,10 +69,10 @@ export default function MassProductionPage() {
     return (
         <main className="bg-white scroll-smooth pb-20">
             <PageHero
-                title="Seri Üretim"
+                title="Mass Production"
                 breadcrumbs={[
-                    { label: "Ana Sayfa", href: "/" },
-                    { label: "Hizmetler" },
+                    { label: "Home", href: "/" },
+                    { label: "Services" },
                 ]}
             />
 
@@ -89,7 +89,7 @@ export default function MassProductionPage() {
                                     onClick={(e) => scrollToSection(e, tab.id)}
                                     className={cn(
                                         "relative px-5 py-2 text-sm font-medium transition-colors duration-300 rounded-full",
-                                        isActive ? "text-white" : "text-neutral-500 hover:text-neutral-900"
+                                        isActive ? "text-white" : "text-neutral-500 hover:text-neutral-900",
                                     )}
                                 >
                                     {isActive && (
@@ -130,9 +130,7 @@ export default function MassProductionPage() {
                         initial={{ opacity: 0, y: 20, scale: 0.8 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 20, scale: 0.8 }}
-                        onClick={() =>
-                            window.scrollTo({ top: 0, behavior: "smooth" })
-                        }
+                        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
                         className="
                             fixed bottom-8 right-8 z-[100]
                             w-12 h-12

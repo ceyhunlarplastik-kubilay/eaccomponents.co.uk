@@ -6,17 +6,16 @@ import { AboutDetails } from "@/features/public/about/components/AboutDetails";
 import AboutExperience from "@/features/public/about/components/AboutExperience";
 
 export const metadata: Metadata = {
-    title: "About Us | EAC Components",
-    /* description: "Ceyhunlar Plastik hakkında detaylı bilgi. 2001’den beri üretim, kalite ve güven.", */
+    title: "About Us",
+    description: "Since 2001, EAC Components has been carrying the load for our customers with dedication, thanks to our strong infrastructure and innovative stance. We are continuously evolving for all our stakeholders.",
     openGraph: {
-        title: "About Us | EAC Components",
-        /* description: "Ceyhunlar Plastik hakkında bilgi alın.", */
+        title: "About Us",
+        description: "Since 2001, EAC Components has been carrying the load for our customers with dedication, thanks to our strong infrastructure and innovative stance. We are continuously evolving for all our stakeholders.",
         type: "website",
-        // url: "https://ceyhunlarplastik.com.tr/hakkimizda",
-        url: "/hakkimizda.jpg",
+        url: "https://eaccomponents.co.uk/about-us",
         images: [
             {
-                url: "/hakkimizda.jpg",
+                url: "/logos/eac-about-us-slider.webp",
                 width: 1200,
                 height: 630,
                 alt: "EAC Components",

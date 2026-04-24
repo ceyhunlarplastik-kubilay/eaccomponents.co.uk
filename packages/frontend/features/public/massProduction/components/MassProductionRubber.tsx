@@ -32,7 +32,7 @@ export function MassProductionRubber() {
                     >
                         <Image
                             src="/logos/rubber.png"
-                            alt="Kauçuk Seri Üretim"
+                            alt="Rubber Mass Production"
                             fill
                             className="object-cover"
                         />
@@ -47,17 +47,17 @@ export function MassProductionRubber() {
                         className="space-y-4"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            Seri Üretim
+                            Mass Production
                         </h2>
-                        <h4 className="text-xl font-semibold text-[var(--color-brand)] -mt-4">
-                            Kauçuk
+                        <h4 className="text-xl font-semibold text-[var(--color-brand-blue)] -mt-4">
+                            Rubber
                         </h4>
 
-                        <p className="text-muted-foreground leading-relaxed">
-                            Seri imalat sürecinde hidrolik presler, özellikle kauçuk ürünlerin üretimi için kullanılır. Kauçuk, elastik ve dayanıklı bir malzemedir ve bir dizi endüstride, özellikle otomotiv, elektronik, tıp ve inşaat gibi sektörlerde yaygın olarak kullanılır.
+                        <p className="leading-relaxed">
+                            Hydraulic presses are used in the mass production process, especially for the production of rubber products. Rubber is an elastic and durable material and is used in a number of industries, particularly in automotive, electronics, medical and construction widely used in industries.
                         </p>
-                        <p className="text-muted-foreground leading-relaxed">
-                            Hidrolik presler, kauçuk ürünlerin seri üretimi için etkili ve verimli bir yöntem sağlar. Bu süreç, kauçuk contalar, conta profilleri, kauçuk parçalar ve benzeri ürünlerin üretiminde yaygın olarak kullanılır.
+                        <p className="leading-relaxed">
+                            Hydraulic presses provide an effective and efficient method for mass production of rubber products. This process widely used in the production of rubber gaskets, gasket profiles, rubber parts and similar products.
                         </p>
                     </motion.div>
                 </div>

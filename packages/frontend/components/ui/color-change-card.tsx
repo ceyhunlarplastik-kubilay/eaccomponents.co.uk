@@ -16,7 +16,7 @@ export default function ServicesBentoGrid() {
                     <ServiceCard
                         title="R&D and Prototyping"
                         description="Your project is developed using advanced drawing and analysis technologies before sample and mass production."
-                        href="/arge-ve-prototipleme"
+                        href="/rd-and-prototyping"
                         image="/services/rd.jpg" // Placeholder
                         className="h-[400px] lg:h-full"
                         priority
@@ -27,13 +27,13 @@ export default function ServicesBentoGrid() {
                         <ServiceCard
                             title="3D Printing and Scanning"
                             description="3D printing-based mass production and prototyping services, including scanning and CAD modelling of projects whose R&D process has been completed, if needed."
-                            href="/3d-baski-ve-tarama"
+                            href="/3d-printing-ve-scanning"
                             image="/services/3d-printer.jpg" // Placeholder
                         />
                         <ServiceCard
                             title="Machining"
                             description="Preparation of plastic, metal, rubber, and bakelite moulds in our moulding department for products whose R&D, analysis, and prototyping are completed."
-                            href="/talasli-imalat"
+                            href="/machining"
                             image="/services/cnc-1.jpg" // Placeholder
                         />
                     </div>
@@ -44,28 +44,28 @@ export default function ServicesBentoGrid() {
                     <ServiceCard
                         title="Mass Production Metal"
                         description="High-volume production of metal parts with completed moulds in our metal pressing department."
-                        href="/seri-uretim#metal"
+                        href="/mass-production#metal"
                         image="/services/cnc-3.jpg"
                         className="h-[400px]"
                     />
                     <ServiceCard
                         title="Mass Production Plastic"
                         description="Mass production of plastic parts using finished moulds in our injection, blow moulding, and extrusion lines."
-                        href="/seri-uretim#plastic"
+                        href="/mass-production#plastic"
                         image="/services/serial-production.jpg"
                         className="h-[400px]"
                     />
                     <ServiceCard
                         title="Mass Production Rubber"
                         description="Mass production of rubber parts with completed moulds in our hydraulic press department."
-                        href="/seri-uretim#rubber"
+                        href="/mass-production#rubber"
                         image="/services/rubber-parts-16x9.jpg"
                         className="h-[400px]"
                     />
                     <ServiceCard
                         title="Mass Production Bakelite"
                         description="Mass production of bakelite components using specialized moulds in our bakelite injection unit."
-                        href="/seri-uretim#bakelite"
+                        href="/mass-production#bakelite"
                         image="/services/rubber-parts-16x9.jpg"
                         className="h-[400px]"
                     />

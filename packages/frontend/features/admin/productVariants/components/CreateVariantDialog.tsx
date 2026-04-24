@@ -108,11 +108,13 @@ const supplierCreateSchema = z.object({
     isActive: z.boolean().default(true),
 })
 
-type VariantFormValues = z.infer<typeof variantSchema>
-type MeasurementTypeCreateValues = z.infer<typeof measurementTypeCreateSchema>
-type ColorCreateValues = z.infer<typeof colorCreateSchema>
-type MaterialCreateValues = z.infer<typeof materialCreateSchema>
-type SupplierCreateValues = z.infer<typeof supplierCreateSchema>
+type VariantFormInput = z.input<typeof variantSchema>
+type VariantFormValues = z.output<typeof variantSchema>
+type MeasurementTypeCreateValues = z.output<typeof measurementTypeCreateSchema>
+type ColorCreateValues = z.output<typeof colorCreateSchema>
+type MaterialCreateValues = z.output<typeof materialCreateSchema>
+type SupplierCreateInput = z.input<typeof supplierCreateSchema>
+type SupplierCreateValues = z.output<typeof supplierCreateSchema>
 
 type Props = {
     mode?: "create" | "edit"
@@ -124,7 +126,7 @@ type Props = {
     variant?: ProductVariant | null
 }
 
-function getDefaultValues(variant?: ProductVariant | null): VariantFormValues {
+function getDefaultValues(variant?: ProductVariant | null): VariantFormInput {
     return {
         name: variant?.name ?? "",
         versionCode: variant?.versionCode ?? "V1",
@@ -540,7 +542,7 @@ export function CreateVariantDialog({
     const [selectedMeasurementType, setSelectedMeasurementType] =
         useState<MeasurementTypeReference | null>(null)
 
-    const form = useForm<VariantFormValues>({
+    const form = useForm<VariantFormInput, undefined, VariantFormValues>({
         resolver: zodResolver(variantSchema),
         defaultValues: getDefaultValues(variant),
     })
@@ -572,7 +574,11 @@ export function CreateVariantDialog({
         },
     })
 
-    const supplierCreateForm = useForm<SupplierCreateValues>({
+    const supplierCreateForm = useForm<
+        SupplierCreateInput,
+        undefined,
+        SupplierCreateValues
+    >({
         resolver: zodResolver(supplierCreateSchema),
         defaultValues: {
             name: "",
@@ -714,7 +720,7 @@ export function CreateVariantDialog({
             materials: [...prev.materials, created],
         }))
 
-        const current = form.getValues("materialIds")
+        const current = form.getValues("materialIds") ?? []
         if (!current.includes(created.id)) {
             form.setValue("materialIds", [...current, created.id], { shouldDirty: true })
         }
@@ -734,7 +740,7 @@ export function CreateVariantDialog({
             suppliers: [...prev.suppliers, created],
         }))
 
-        const current = form.getValues("supplierIds")
+        const current = form.getValues("supplierIds") ?? []
         if (!current.includes(created.id)) {
             const nextIds = [...current, created.id]
             form.setValue("supplierIds", nextIds, { shouldDirty: true })
@@ -982,7 +988,7 @@ export function CreateVariantDialog({
                         value={selectedSuppliers}
                         onChange={(items) => {
                             const nextIds = items.map((item) => item.id)
-                            const currentPrimary = form.getValues("primarySupplierId")
+                            const currentPrimary = form.getValues("primarySupplierId") ?? ""
                             const resolvedPrimary =
                                 nextIds.includes(currentPrimary) ? currentPrimary : (nextIds[0] ?? "")
 

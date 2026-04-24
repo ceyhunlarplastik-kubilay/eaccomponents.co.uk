@@ -25,10 +25,10 @@ export function ArgeContent() {
 
             {/* HERO */}
             <PageHero
-                title="Ar-Ge ve Prototipleme"
+                title="R&D and Prototyping"
                 breadcrumbs={[
-                    { label: "Ana Sayfa", href: "/" },
-                    { label: "Hizmetler" },
+                    { label: "Home", href: "/" },
+                    { label: "Services" },
                 ]}
             />
             {/* ================= 1. BLOCK ================= */}
@@ -44,11 +44,11 @@ export function ArgeContent() {
                         className="space-y-5"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            ARGE ve Prototip Geliştirme Süreçleri
+                            R&D and Prototype Development Processes
                         </h2>
 
                         <p className="text-muted-foreground leading-relaxed">
-                            ARGE (Araştırma ve Geliştirme) ve prototip geliştirme, bir organizasyonun veya şirketin yenilik ve ilerleme sürecinde kritik bir rol oynar. Bu süreçler, yeni ürünlerin, hizmetlerin veya iş süreçlerinin yaratılması, iyileştirilmesi ve test edilmesi için kullanılır.
+                            R&D (Research and Development) and prototype development is the process of innovation and progress of an organisation or company. plays a critical role in the process. These processes include the creation of new products, services or business processes, is used for optimisation and testing.
                         </p>
                     </motion.div>
 
@@ -99,31 +99,31 @@ export function ArgeContent() {
                         className="space-y-4"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            ARGE (Araştırma ve Geliştirme)
+                            R&D (Research and Development)
                         </h2>
 
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                Yenilik ve İlerleme: ARGE, yeni fikirlerin ve teknolojilerin keşfi ve geliştirilmesi anlamına gelir. Bu, şirketin rekabet avantajını sürdürebilmesi için kritiktir.
+                                Innovation and Progress: R&D means the discovery and development of new ideas and technologies. This is critical for the company to maintain its competitive advantage.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                Ürün ve Süreç Geliştirme: ARGE faaliyetleri, mevcut ürünleri veya iş süreçlerini iyileştirmek ve daha etkin hale getirmek için gerçekleştirilebilir. Bu, ürünlerin kalitesini artırabilir ve üretim süreçlerini optimize edebilir.
+                                Product and Process Development: R&D activities can be carried out to improve existing products or business processes and make them more efficient. This can improve the quality of products and optimise production processes.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                Pazar Analizi: ARGE, pazar eğilimlerini ve müşteri ihtiyaçlarını anlamak için kullanılabilir. Bu, gelecekteki taleplere uygun ürün ve hizmetlerin geliştirilmesine yardımcı olabilir.
+                                Market Analysis: R&D can be used to understand market trends and customer needs. This can help in the development of products and services in line with future demands.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                Teknolojik Rekabet: ARGE faaliyetleri, teknolojik bir rekabet avantajı sağlamak için kullanılabilir. Yenilikçi teknolojiler ve çözümler, şirketin sektöründeki liderliğini sürdürebilmesine yardımcı olabilir.
+                                Technological Competition: R&D activities can be used to gain a technological competitive advantage. Innovative technologies and solutions can help the company maintain its leadership in its industry.
                             </p>
                         </div>
                     </motion.div>
@@ -142,31 +142,31 @@ export function ArgeContent() {
                         className="space-y-4"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            Üretim Öncesi Planlama
+                            Prototype Development:
                         </h2>
 
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                Fiziksel Ürün veya Süreç Modelleme: Prototip geliştirme, bir fikrin veya konseptin fiziksel bir modelini oluşturmayı içerir. Bu, tasarım hatalarını belirlemek ve iyileştirmeler yapmak için önemlidir.
+                                Physical Product or Process Modelling: Prototype development involves creating a physical model of an idea or concept. This is important for identifying design flaws and making improvements.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                Test ve Geri Bildirim: Prototipler, gerçek dünya koşullarında test edilebilir. Bu, ürünün veya sürecin performansını değerlendirmek ve müşteri geri bildirimini toplamak için kullanılır.
+                                Testing and Feedback: Prototypes can be tested under real world conditions. This is used to evaluate the performance of the product or process and to gather customer feedback.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                Maliyet ve Zaman Tasarrufu: Prototip geliştirme aşaması, son ürün veya süreçte maliyetli hataların önlenmesine ve zaman tasarrufu sağlamaya yardımcı olabilir. İleri aşamalarda düzeltilmesi zor olan hataların erken tespiti mümkündür.
+                                Cost and Time Savings: The prototype development phase can help avoid costly errors and save time in the final product or process. Early detection of errors that are difficult to correct in later stages is possible.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start">
                             <Check className="text-green-500 mt-1 w-6 h-6 shrink-0" />
                             <p className="text-muted-foreground leading-relaxed">
-                                İnovasyon Teşviki: Prototipler, şirket içinde inovasyon kültürünü teşvik eder. Yaratıcı fikirlerin somut bir şekilde ifade edilmesini sağlar ve ekip üyelerinin katkılarını görmelerine olanak tanır.
+                                Fostering Innovation: Prototypes foster a culture of innovation within the company. It allows creative ideas to be expressed in a concrete way and allows team members to see their contributions.
                             </p>
                         </div>
                     </motion.div>
@@ -199,7 +199,7 @@ export function ArgeContent() {
                         viewport={{ once: true }}
                         className="text-xl md:text-lg font-medium text-[var(--color-brand)] leading-relaxed"
                     >
-                        ARGE ve prototip geliştirme süreçleri, bir organizasyonun sürdürülebilirliğini sağlamak, rekabet avantajı elde etmek ve müşteri ihtiyaçlarına daha iyi yanıt verebilmek için önemli araçlardır. İyi planlanmış ARGE ve etkili prototip geliştirme süreçleri, bir şirketin büyümesine ve başarılı olmasına katkıda bulunabilir.
+                        R&D and prototype development processes ensure the sustainability of an organisation and provide competitive advantage. and to better respond to customer needs. Well-planned R&D and effective prototype development processes can contribute to the growth and success of a company.
                     </motion.p>
                 </div>
             </section>

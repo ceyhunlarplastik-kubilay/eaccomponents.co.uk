@@ -1,0 +1,2 @@
+-- AlterEnum
+ALTER TYPE "AssetRole" ADD VALUE 'CATALOG_COVER';

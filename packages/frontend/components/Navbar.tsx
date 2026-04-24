@@ -65,7 +65,7 @@ export function Navbar({ categories = [] }: { categories?: any[] }) {
             {/* =============================
           iOS SAFARI STYLE MOBILE MENU
           ============================= */}
-            <MobileMenu setMobileOpen={setMobileOpen} mobileOpen={mobileOpen} />
+            {/* <MobileMenu setMobileOpen={setMobileOpen} mobileOpen={mobileOpen} /> */}
         </>
     );
 }

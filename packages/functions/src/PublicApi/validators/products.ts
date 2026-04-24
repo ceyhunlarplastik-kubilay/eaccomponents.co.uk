@@ -14,6 +14,7 @@ export const assetRoleEnum = z.enum([
     "PRIMARY",
     "ANIMATION",
     "GALLERY",
+    "CATALOG_COVER",
     "DOCUMENT",
     "TECHNICAL_DRAWING",
     "MODEL_3D",

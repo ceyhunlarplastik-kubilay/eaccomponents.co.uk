@@ -8,6 +8,10 @@ import {
 
 import { CategoryCard } from "@/components/navigation/CategoryCard";
 import type { Category } from "@/features/public/categories/types";
+import {
+    getCategoryAnimationImage,
+    getCategoryPrimaryImage,
+} from "@/features/public/categories/utils/getPrimaryImage";
 
 export function CategoryNavigationItem({
     categories,
@@ -27,18 +31,21 @@ export function CategoryNavigationItem({
                     <div className="w-full px-6 md:px-8">
                         <ul className="grid gap-2 grid-cols-2 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7 2xl:grid-cols-8">
                             {categories.map((category) => {
-                                const primaryImage = category.assets?.find((a) => a.role === "PRIMARY")?.url;
-                                const animatedImage = category.assets?.find((a) => a.role === "ANIMATION")?.url;
+                                const primaryImage = getCategoryPrimaryImage(category);
+                                const animatedImage = getCategoryAnimationImage(category);
+
+                                if (!primaryImage) return null;
 
                                 return (
                                     <CategoryCard
                                         key={category.id}
                                         title={category.name}
                                         code={category.code}
-                                        href={`/urun-kategori/${category.slug}`}
+                                        // href={`/product-category/${category.slug}`}
+                                        href={`/products`}
                                         // href={`/urunler/filtre?category=${category.slug}`}
-                                        imageStatic={primaryImage ?? "/categories/img/1.jpg"}
-                                        imageAnimated={animatedImage ?? "/categories/gif/1.gif"}
+                                        imageStatic={primaryImage}
+                                        imageAnimated={animatedImage ?? undefined}
                                         asNavigationItem
                                     >
                                         {category.name}

@@ -4,14 +4,16 @@ import {
     fetchCategories,
     fetchCategoryById,
 } from "@/features/public/categories/api/fetchCategories";
+import type { Category } from "@/features/public/categories/types";
 
-export function useCategories() {
+export function useCategories(initialData?: Category[]) {
     return useQuery({
         queryKey: ["categories"],
         queryFn: fetchCategories,
         staleTime: 5 * 60 * 1000,
         gcTime: 60 * 60 * 1000,
         retry: 1,
+        initialData,
     });
 }
 

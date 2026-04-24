@@ -42,7 +42,7 @@ export default async function ProductVariantDetailsPage({ params, searchParams }
                 breadcrumbs={[
                     { label: "Ana Sayfa", href: "/" },
                     { label: "Ürünler", href: "/urunler" },
-                    { label: product.category?.name || "Kategori Yok", href: product.category?.slug ? `/urun-kategori/${product.category.slug}` : "/" },
+                    { label: product.category?.name || "Kategori Yok", href: product.category?.slug ? `/product-category/${product.category.slug}` : "/" },
                     { label: product.name, href: `/urun/${product.slug}` },
                     { label: "Varyant Detayı" },
                 ]}

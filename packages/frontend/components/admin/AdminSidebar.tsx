@@ -271,7 +271,7 @@ export function AdminSidebar() {
 
                 {/* FOOTER */}
                 <div className="mt-auto text-xs text-neutral-400">
-                    {!collapsed && "Ceyhunlar Admin"}
+                    {!collapsed && "EAC Admin"}
                 </div>
             </motion.aside>
         </>

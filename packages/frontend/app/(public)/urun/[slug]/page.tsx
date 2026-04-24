@@ -70,11 +70,10 @@ export default async function ProductPage({ params }: PageProps) {
                     { label: "Home", href: "/" },
                     { label: "Products", href: "/products" },
                     /* { label: product.category.name, href: `/kategori/${product.category.slug}` }, */
-                    { label: product.category?.name || "Category Not Found", href: product.category?.slug ? `/urun-kategori/${product.category.slug}` : "/" },
+                    { label: product.category?.name || "Category Not Found", href: product.category?.slug ? `/product-category/${product.category.slug}` : "/" },
                     { label: product.name }
                 ]}
             />
-
             <section className="mx-auto max-w-7xl px-6 py-6">
 
                 {/* PRODUCT HERO */}

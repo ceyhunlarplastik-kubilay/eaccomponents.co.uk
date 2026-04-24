@@ -70,6 +70,7 @@ publicApi.route("GET /categories/{id}", {
 
 publicApi.route("GET /categories", {
     handler: `${folderPrefix}/categories/actions.listCategories`,
+    name: `${$app.name}-${$app.stage}-PublicApi-listCategories`,
     ...defaultOptions,
 });
 

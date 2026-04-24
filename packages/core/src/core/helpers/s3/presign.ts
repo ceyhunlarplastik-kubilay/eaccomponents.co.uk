@@ -36,6 +36,9 @@ function getFolderByRole(role: string) {
         case "GALLERY":
             return "gallery"
 
+        case "CATALOG_COVER":
+            return "catalog-cover"
+
         case "DOCUMENT":
             return "documents"
 

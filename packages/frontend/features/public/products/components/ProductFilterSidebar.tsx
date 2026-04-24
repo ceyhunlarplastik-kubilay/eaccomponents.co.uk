@@ -280,11 +280,11 @@ export default function ProductFilterSidebar({
         <aside className="sticky top-24">
             <div className="relative overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm">
                 <div className="flex items-center justify-between border-b px-5 py-4">
-                    <h2 className="text-base font-semibold">Filtreler</h2>
+                    <h2 className="text-base font-semibold">Filters</h2>
                     {hasActiveFilters && (
                         <Button size="sm" variant="ghost" onClick={clearAll}>
                             <X className="w-4 h-4 mr-1" />
-                            Temizle
+                            Clear
                         </Button>
                     )}
                 </div>
@@ -410,7 +410,7 @@ export default function ProductFilterSidebar({
 
                     <div className="text-sm text-neutral-500 flex gap-2 items-center">
                         {isPending ? <Loader2 className="animate-spin w-4 h-4" /> : <Search className="w-4 h-4" />}
-                        {isPending ? "Filtreleniyor..." : "Hazır"}
+                        {isPending ? "Filtering..." : "Ready"}
                     </div>
                 </div>
             </div>

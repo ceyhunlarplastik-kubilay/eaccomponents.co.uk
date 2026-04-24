@@ -73,7 +73,11 @@ export function NavbarClient({ categories }: { categories: Category[] }) {
 
             </motion.div>
 
-            <MobileMenu setMobileOpen={setMobileOpen} mobileOpen={mobileOpen} />
+            <MobileMenu
+                setMobileOpen={setMobileOpen}
+                mobileOpen={mobileOpen}
+                categories={categories}
+            />
         </>
     );
 }

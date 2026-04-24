@@ -1,21 +1,18 @@
 "use client"
 
 import { GlowCard } from "@/components/ui/spotlight-card"
-// import { PdfPreview } from "./PdfPreview"
 import { Button } from "@/components/ui/button"
 import { Download } from "lucide-react"
 import Link from "next/link"
-import dynamic from "next/dynamic"
+import Image from "next/image"
+import {
+    getCatalogFromCategory,
+    getCatalogCoverFromCategory,
+} from "@/features/public/catalogs/utils/getCatalogFromCategory"
 
-const PdfPreview = dynamic(
-    () => import("./PdfPreview").then(m => m.PdfPreview),
-    { ssr: false } // 🔥 kritik
-)
-
-export function CatalogCard({ category }: { category: any }) {
-    const catalog = category.assets?.find(
-        (a: any) => a.type === "PDF" && a.role === "DOCUMENT"
-    )
+export function CatalogCard({ category, index = 0 }: { category: any; index?: number }) {
+    const catalog = getCatalogFromCategory(category)
+    const cover = getCatalogCoverFromCategory(category)
 
     if (!catalog) return null
 
@@ -33,7 +30,21 @@ export function CatalogCard({ category }: { category: any }) {
                             target="_blank"
                             className="relative block w-full max-w-[250px] mx-auto aspect-[210/297] bg-white overflow-hidden border border-neutral-200 rounded-lg shadow-sm transition-transform duration-300 group-hover:scale-[1.015]"
                         >
-                            <PdfPreview url={catalog.url} />
+                            {cover?.url ? (
+                                <Image
+                                    src={cover.url}
+                                    alt={`${category.name} catalog cover`}
+                                    fill
+                                    sizes="(max-width: 768px) 90vw, (max-width: 1280px) 45vw, 250px"
+                                    priority={index < 4}
+                                    loading={index < 4 ? "eager" : "lazy"}
+                                    className="object-cover"
+                                />
+                            ) : (
+                                <div className="absolute inset-0 flex items-center justify-center text-xs text-neutral-500 bg-neutral-100">
+                                    No cover image
+                                </div>
+                            )}
 
                             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300" />
                         </Link>

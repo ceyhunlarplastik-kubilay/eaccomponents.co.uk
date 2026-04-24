@@ -34,14 +34,14 @@ export function MassProductionMetal() {
                         className="space-y-4"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            Seri Üretim
+                            Mass Production
                         </h2>
-                        <h4 className="text-xl font-semibold text-[var(--color-brand)] -mt-4">
-                            Sac Metal
+                        <h4 className="text-xl font-semibold text-[var(--color-brand-blue)] -mt-4">
+                            Metal
                         </h4>
 
                         <p className="text-muted-foreground leading-relaxed">
-                            “Sac metal,” genellikle metal levha veya plakaları ifade eden bir terimdir. Metal endüstrisinde, genellikle çelik, alüminyum veya bakır gibi malzemelerden yapılmış metal levhaları ifade eder. Bu metal levhalar, çeşitli kalınlıklarda ve özelliklerde olabilir ve endüstriyel uygulamalarda, inşaat sektöründe, otomotiv endüstrisinde, gemi yapımında ve birçok başka alanında kullanılır.
+                            Sheet metal,” is a term that usually refers to metal sheets or plates. In the metal industry, it is usually refers to metal sheets made of materials such as steel, aluminium or copper. These metal sheets, can be of various thicknesses and specifications and are used in industrial applications, construction industry, automotive industry, shipbuilding and many other fields.
                         </p>
                     </motion.div>
 
@@ -96,12 +96,12 @@ export function MassProductionMetal() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Malzemeler:
+                                    Materials:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Sac metal, genellikle çelik, alüminyum, bakır, paslanmaz çelik gibi metal malzemelerden yapılır. Malzeme seçimi, uygulama, dayanıklılık ve maliyet faktörleri gibi bir dizi kritere bağlı olarak değişebilir.
+                                Sheet metal is usually made from metal materials such as steel, aluminium, copper, stainless steel. The choice of material can vary depending on a number of criteria such as application, durability and cost factors.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -109,12 +109,12 @@ export function MassProductionMetal() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Üretim Süreci:
+                                    Production Process:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Sac metal, metal plakaların haddeleme veya presleme gibi çeşitli üretim süreçleri kullanılarak istenen kalınlık ve şekle getirilmesiyle üretilir. Metal levhalar, haddeleme makineleri veya presleme ekipmanları aracılığıyla şekillendirilir.
+                                Sheet metal is produced by forming metal plates to the desired thickness and shape using various production processes such as rolling or pressing. The metal sheets are shaped by rolling machines or pressing equipment.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -122,12 +122,12 @@ export function MassProductionMetal() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Kullanım Alanları:
+                                    Areas of Use:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Sac metal, birçok endüstri ve sektörde geniş bir kullanım alanına sahiptir. Örneğin, inşaat sektöründe çatı kaplamaları, otomotiv endüstrisinde araç gövdesi parçaları, beyaz eşya üretiminde kaplama panelleri gibi birçok alanda kullanılır.
+                                Sheet metal has a wide range of uses in many industries and sectors. For example, it is used in many areas such as roof coverings in the construction industry, vehicle body parts in the automotive industry, coating panels in white goods production.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -135,12 +135,12 @@ export function MassProductionMetal() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Çeşitli Kalınlıklar ve Boyutlar:
+                                    Various Thicknesses and Sizes:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Sac metal, çok çeşitli kalınlıklarda ve boyutlarda bulunabilir. Bu, belirli uygulama gereksinimlerine uygun olarak seçilebileceği anlamına gelir.
+                                Sheet metal can be found in a wide variety of thicknesses and sizes. This means that it can be selected in accordance with specific application requirements.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -148,12 +148,12 @@ export function MassProductionMetal() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Paslanmazlık ve Kaplama:
+                                    Rustproofing and Coating:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Paslanmaz çelik sac metal gibi bazı türler, dayanıklılıklarını artırmak için paslanmazlık özelliklerine sahiptir. Ayrıca, bazı durumlarda özel kaplama işlemlerine tabi tutulabilirler.
+                                Some types, such as stainless steel sheet metal, have stainless properties to increase their durability. They can also be subjected to special coating processes in some cases.
                             </p>
                         </div>
                         <div className="space-y-2 group hover:translate-x-1 transition">
@@ -161,12 +161,12 @@ export function MassProductionMetal() {
                             <div className="flex items-center gap-3">
                                 <Check className="text-[var(--color-brand)] w-6 h-6 shrink-0" />
                                 <h4 className="font-semibold text-[var(--color-brand)]">
-                                    Sürdürülebilirlik:
+                                    Sustainability:
                                 </h4>
                             </div>
                             {/* ALT SATIR: PARAGRAF */}
                             <p className="text-muted-foreground leading-relaxed text-sm pl-9">
-                                Metalin geri dönüşümü, sac metalin sürdürülebilirliğini artırabilir. Geri dönüşüme uygun metal kullanımı, çevresel etkileri azaltabilir ve doğal kaynakları daha verimli bir şekilde kullanabilir.
+                                Recycling metal can improve the sustainability of sheet metal. The use of recyclable metal can reduce environmental impacts and utilise natural resources more efficiently.
                             </p>
                         </div>
                     </motion.div>
@@ -187,11 +187,11 @@ export function MassProductionMetal() {
                         viewport={{ once: true }}
                         className="space-y-4"
                     >
-                        <h4 className="text-xl md:text-2xl font-semibold text-[var(--color-brand)]">
-                            Endüstride Sac Metal Kullanımı
+                        <h4 className="text-xl md:text-2xl font-semibold text-white]">
+                            Sheet Metal Usage in Industry
                         </h4>
                         <p className="text-lg md:text-xl text-neutral-300 leading-relaxed font-light italic">
-                            “Sac metal, dayanıklılık, mukavemet ve şekillendirilebilirlik gibi avantajları nedeniyle birçok endüstride yaygın olarak tercih edilen bir malzemedir. Bu malzemenin kullanımı, teknolojik gelişmelerle birlikte sürekli olarak evrim geçirir.”
+                            Sheet metal is used in many industries due to its advantages such as durability, strength and formability. is a widely preferred material. The use of this material, together with technological developments continuously evolve and diversify in accordance with industry needs.
                         </p>
                     </motion.div>
 
@@ -210,7 +210,7 @@ export function MassProductionMetal() {
                         viewport={{ once: true }}
                         className="text-neutral-400 leading-relaxed max-w-2xl mx-auto"
                     >
-                        Kalıp tasarımı, genellikle metal veya plastik gibi malzemelerden ürünlerin seri üretimi için kullanılan kalıp ya da matrisin tasarım sürecini ifade eder. Bu tasarım süreci, önceden belirlenmiş bir ürünün belirli bir formda, ölçüde ve malzemede üretilmesini sağlamak amacıyla gerçekleştirilir.
+                        Mould design is the design of moulds used for the mass production of products, usually from materials such as metal or plastic. refers to the design process of the mould or matrix. This design process involves the design of a predetermined product is carried out in order to ensure that it is produced in a form, size and material. Mould design is usually includes the following steps:
                     </motion.p>
                 </div>
             </section>
@@ -230,25 +230,25 @@ export function MassProductionMetal() {
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                İhtiyaç Analizi: İlk adım, üretilecek parçanın ihtiyaçları ve gereksinimleri üzerine bir analiz yapmaktır. Bu, parçanın boyutları, malzemesi, dayanıklılığı ve diğer özellikleri içerir.
+                                Needs Analysis: The first step is to conduct an analysis on the needs and requirements of the part to be manufactured. This includes the dimensions, material, durability and other features of the part.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                Tasarım Konseptleri: İhtiyaç analizine dayanarak, farklı tasarım konseptleri geliştirilir. Bu konseptler, ürünün şekli, boyutları, malzemesi ve üretim süreci gibi faktörleri içerir.
+                                Design Concepts: Based on the needs analysis, different design concepts are developed. These concepts include factors such as the shape, dimensions, material and production process of the product.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                CAD (Bilgisayar Destekli Tasarım) Modelleme: Seçilen tasarım konseptleri, CAD yazılımı kullanılarak dijital olarak modellenir. Bu adım, ürünün üç boyutlu bir tasarımının oluşturulmasını içerir.
+                                CAD (Computer Aided Design) Modelling: Selected design concepts are digitally modelled using CAD software. This step involves the creation of a three-dimensional design of the product.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                Analiz ve Optimizasyon: CAD modeli üzerinde analizler yapılır ve tasarımın dayanıklılığı, akışkanlık, sıcaklık dağılımı gibi faktörler incelenir. Gerekirse, tasarım optimizasyonu yapılır.
+                                Analysis and Optimisation: Analyses are performed on the CAD model and factors such as durability of the design, fluidity, temperature distribution are examined. If necessary, the design is optimised.
                             </p>
                         </div>
                     </motion.div>
@@ -301,25 +301,25 @@ export function MassProductionMetal() {
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                Detaylı Tasarım: Seçilen tasarım üzerinde detaylı bir çalışma yapılır. Bu adımda, parçanın her bir detayı, toleranslar, montaj noktaları ve malzeme seçimi belirlenir.
+                                Detailed Design: A detailed study is carried out on the selected design. In this step, each detail of the part, tolerances, assembly points and material selection are determined.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                Üretim Sürecinin Belirlenmesi: Kalıp tasarımı, üretim sürecinin belirlenmesini içerir. Bu, hangi malzemenin kullanılacağı, kalıp üretim süreci ve kalıp üretimi için gereken ekipmanlar gibi faktörleri içerir.
+                                Determination of the Production Process: Mould design involves determining the manufacturing process. This includes factors such as which material will be used, the mould manufacturing process and the equipment required for mould production.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                Prototip Üretimi ve Test: Tasarımın bir prototipi üretilir ve test edilir. Bu, tasarımın gerçek dünya koşullarında nasıl performans gösterdiğini değerlendirmek için önemlidir.
+                                Prototype Production and Testing: A prototype of the design is produced and tested. This is important to evaluate how the design performs in real world conditions.
                             </p>
                         </div>
                         <div className="flex gap-3 items-start group hover:translate-x-1 transition">
                             <Check className="text-[var(--color-brand)] w-5 h-5 shrink-0 mt-1" />
                             <p className="text-muted-foreground leading-relaxed text-sm">
-                                Kalıp Üretimi: Prototip testlerinden sonra, onaylanan tasarıma göre kalıp üretimi gerçekleştirilir. Bu genellikle CNC (Bilgisayarlı Sayısal Kontrol) makineleri veya elektrik deşarj işlemleri gibi yüksek hassasiyetli üretim yöntemleri kullanılarak yapılır.
+                                Mould Production: After prototype testing, mould production is carried out according to the approved design. This is usually done using high precision manufacturing methods such as CNC (Computerised Numerical Control) machines or electrical discharge processes.
                             </p>
                         </div>
                     </motion.div>
@@ -336,7 +336,7 @@ export function MassProductionMetal() {
                         viewport={{ once: true }}
                         className="text-xl md:text-lg font-medium text-[var(--color-brand)] leading-relaxed"
                     >
-                        Kalıp tasarımı, endüstriyel üretim süreçlerinde kritik bir rol oynar ve ürünlerin kalitesi, maliyeti ve üretim hızı üzerinde büyük etkisi bulunmaktadır. İyi bir kalıp tasarımı, ürünlerin daha etkili bir şekilde üretilmesine ve pazarlanmasına olanak tanır.
+                        Mould design plays a critical role in industrial manufacturing processes and is essential for the quality, cost and production of products. has a great influence on the speed. A good mould design allows products to be manufactured more efficiently. production and marketing.
                     </motion.p>
                 </div>
             </section>

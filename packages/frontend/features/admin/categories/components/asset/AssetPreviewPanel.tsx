@@ -10,12 +10,10 @@ import type { Asset } from "@/features/public/assets/types";
 
 type Props = {
     asset: Asset | null;
-    refetchCategory: () => Promise<void>;
 };
 
 export function AssetPreviewPanel({
     asset,
-    refetchCategory,
 }: Props) {
 
     const deleteMutation = useDeleteAsset()
@@ -39,7 +37,6 @@ export function AssetPreviewPanel({
 
         deleteMutation.mutate({
             assetId: asset.id,
-            refetchCategory,
         })
 
     };

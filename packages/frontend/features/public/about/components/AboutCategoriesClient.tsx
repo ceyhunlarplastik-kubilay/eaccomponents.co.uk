@@ -52,7 +52,8 @@ export default function AboutCategoriesClient({
                         return (
                             <Link
                                 key={category.id}
-                                href={`/urun-kategori/${category.slug}`}
+                                // href={`/product-category/${category.slug}`}
+                                href={`/catalogs`}
                                 className="group block rounded-xl border bg-white overflow-hidden transition hover:shadow-md"
                             >
                                 {/* IMAGE */}
@@ -94,7 +95,7 @@ export default function AboutCategoriesClient({
                 {/* EMPTY */}
                 {filtered.length === 0 && (
                     <div className="mt-16 text-center text-neutral-500">
-                        Sonuç bulunamadı
+                        No results found
                     </div>
                 )}
             </div>

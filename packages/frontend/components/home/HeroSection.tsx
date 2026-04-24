@@ -80,7 +80,7 @@ export function HeroSection() {
                             >
                                 <Button asChild variant="brand" size="lg">
                                     {/* <Link href="/urunler/filtre"> */}
-                                    <Link href="/urunler">
+                                    <Link href="/products">
                                         View Products
                                     </Link>
                                 </Button>

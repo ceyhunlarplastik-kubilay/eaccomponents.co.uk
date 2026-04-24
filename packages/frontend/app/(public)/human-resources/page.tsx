@@ -11,7 +11,7 @@ const structuredData = {
 };
 
 export const metadata: Metadata = {
-    title: "Human Resources | EAC Components",
+    title: "Human ResourcesComponents",
     description:
         "Join the EAC Components family. Submit your CV through the Human Resources application form.",
     keywords: [
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         "Plastic Industry",
     ],
     openGraph: {
-        title: "Human Resources | EAC Components",
+        title: "Human Resources",
         description:
             "Join the EAC Components family. Submit your CV through the Human Resources application form.",
         type: "website",

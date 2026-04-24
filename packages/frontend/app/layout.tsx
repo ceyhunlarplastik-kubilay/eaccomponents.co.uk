@@ -20,19 +20,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ceyhunlarplastik.com.tr"),
+  metadataBase: new URL("https://eaccomponents.co.uk"),
 
   title: {
-    default: "Ceyhunlar Plastik",
-    template: "%s | Ceyhunlar Plastik",
+    default: "EAC Components",
+    template: "%s | EAC Components",
   },
 
   description:
-    "Ceyhunlar Plastik – plastik, bakalit ve metal parçalar için yüksek hassasiyetli üretim çözümleri.",
+    "EAC Components – high-precision manufacturing solutions for plastic, bakelite, and metal parts.",
 
   openGraph: {
-    siteName: "Ceyhunlar Plastik",
-    locale: "tr_TR",
+    siteName: "EAC Components",
+    locale: "en_US",
     type: "website",
   },
 
@@ -41,11 +41,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon-5312.png", type: "image/png" },
+      { url: "/icon.png", type: "image/png" },
     ],
-    shortcut: ["/favicon-5312.png"],
+    shortcut: ["/icon.png"],
     apple: [
-      { url: "/favicon-5312.png" },
+      { url: "/icon.png" },
     ],
   },
 };

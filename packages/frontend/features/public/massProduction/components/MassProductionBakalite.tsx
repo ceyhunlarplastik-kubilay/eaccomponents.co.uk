@@ -32,20 +32,20 @@ export function MassProductionBakalite() {
                         className="space-y-4"
                     >
                         <h2 className="text-2xl md:text-3xl font-semibold text-neutral-900">
-                            Seri Üretim
+                            Mass Production
                         </h2>
-                        <h4 className="text-xl font-semibold text-[var(--color-brand)] -mt-4">
-                            Bakalit
+                        <h4 className="text-xl font-semibold text-[var(--color-brand-blue)] -mt-4">
+                            Bakalite
                         </h4>
 
-                        <p className="text-muted-foreground leading-relaxed">
-                            Bakalit, ısıya ve kimyasallara dayanıklı, sert bir termoset plastiktir. Elektrik yalıtımı özelliği nedeniyle elektrik ve elektronik endüstrisinde yaygın olarak kullanılır. Ayrıca mutfak gereçleri, telefon gövdeleri ve çeşitli endüstriyel ekipmanlarda da tercih edilmektedir.
+                        <p className="leading-relaxed">
+                            Bakalite is a hard thermosetting plastic resistant to heat and chemicals. Due to its electrical insulation properties, it is widely used in the electrical and electronics industry. It is also preferred in kitchenware, telephone bodies and various industrial equipment.
                         </p>
-                        <p className="text-muted-foreground leading-relaxed">
-                            Kalıplama yöntemiyle istenilen forma kolayca dönüştürülebilen bakalit, yüksek sıcaklıklarda dahi mekanik dayanımını korur. Bu özellikleri sayesinde uzun ömürlü, güvenilir ve maliyet açısından verimli bir malzeme olarak endüstride önemli bir yer tutar.
+                        <p className="leading-relaxed">
+                            Bakalite, which can be easily converted into the desired shape by molding method, maintains its mechanical strength even at high temperatures. Thanks to these properties, it holds an important place in the industry as a durable, reliable and cost-effective material.
                         </p>
-                        <p className="text-muted-foreground leading-relaxed">
-                            Günümüzde modern plastiklerin ortaya çıkmasına rağmen, bakalit halen bazı özel uygulamalarda tercih edilmeye devam etmektedir.
+                        <p className="leading-relaxed">
+                            Although modern plastics have emerged today, bakelite is still preferred in some special applications.
                         </p>
                     </motion.div>
 

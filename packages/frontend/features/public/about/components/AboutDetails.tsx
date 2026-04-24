@@ -38,10 +38,9 @@ export function AboutDetails() {
                             Additionally, when customers request custom products in plastic, bakelite, rubber, and metal accessories and fasteners, we conduct R&D, produce prototypes, prepare molds for serial production, and manage serial manufacturing. This allows us to oversee the entire product development process from start to finish.
                         </p>
 
-                        <p>
-                            Bu doğrultuda günümüz ticaretinin ihtiyaçlarını karşılama amacıyla da
-                            girişimlerde bulunduk.
-                        </p>
+                        {/* <p>
+                            In line with this, we have also taken initiatives to meet the needs of today's trade.
+                        </p> */}
 
                         <p>
                             We continuously monitor technological advancements and industry trends, ensuring that we keep up with developments. To address current trade needs, we have increased our R&D investments and launched our R&D and 3D unit in 2018. We now offer free R&D and planning services to our clients.

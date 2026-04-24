@@ -1,14 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { categoryItems } from "@/constants/products";
+import { corporateItems } from "@/constants/corporates";
+import { serviceItems } from "@/constants/services";
+import type { Category } from "@/features/public/categories/types";
 
 export const MobileMenu = ({
     setMobileOpen,
     mobileOpen,
+    categories,
 }: {
     setMobileOpen: (open: boolean) => void;
     mobileOpen: boolean;
+    categories: Category[];
 }) => {
     return (
         <div
@@ -55,17 +59,9 @@ export const MobileMenu = ({
 
                 {/* LINKS */}
                 <nav className="flex flex-col space-y-1 p-5 text-lg font-medium overflow-y-auto h-[calc(100%-70px)]">
-                    <Link
-                        className="menu-item-ios py-2 border-b border-gray-100"
-                        href="/about-us"
-                        onClick={() => setMobileOpen(false)}
-                    >
-                        Kurumsal
-                    </Link>
-
                     <details className="menu-item-ios group border-b border-gray-100">
                         <summary className="cursor-pointer py-3 flex justify-between items-center list-none">
-                            Ürünler
+                            Corporate
                             <svg
                                 className="w-4 h-4 transition-transform group-open:rotate-180"
                                 fill="none"
@@ -81,14 +77,14 @@ export const MobileMenu = ({
                             </svg>
                         </summary>
                         <div className="ml-3 mb-2 flex flex-col gap-2 text-base text-muted-foreground">
-                            {categoryItems.map((c) => (
+                            {corporateItems.map((item) => (
                                 <Link
-                                    key={c.title}
+                                    key={item.href}
                                     className="menu-subitem-ios py-1 block"
-                                    href={c.href}
+                                    href={item.href}
                                     onClick={() => setMobileOpen(false)}
                                 >
-                                    {c.title}
+                                    {item.title}
                                 </Link>
                             ))}
                         </div>
@@ -96,7 +92,7 @@ export const MobileMenu = ({
 
                     <details className="menu-item-ios group border-b border-gray-100">
                         <summary className="cursor-pointer py-3 flex justify-between items-center list-none">
-                            Hizmetler
+                            Categories
                             <svg
                                 className="w-4 h-4 transition-transform group-open:rotate-180"
                                 fill="none"
@@ -112,33 +108,30 @@ export const MobileMenu = ({
                             </svg>
                         </summary>
                         <div className="ml-3 mb-2 flex flex-col gap-2 text-base text-muted-foreground">
+                            {categories.map((category) => (
+                                <Link
+                                    key={category.id}
+                                    className="menu-subitem-ios py-1 block"
+                                    href={`/product-category/${category.slug}`}
+                                    onClick={() => setMobileOpen(false)}
+                                >
+                                    <span className="text-neutral-500">{category.code}.</span>{" "}
+                                    {category.name}
+                                </Link>
+                            ))}
                             <Link
-                                href="#"
-                                className="py-1 block"
+                                className="menu-subitem-ios py-1 block text-neutral-500"
+                                href="/products"
                                 onClick={() => setMobileOpen(false)}
                             >
-                                Özel Tasarım
-                            </Link>
-                            <Link
-                                href="#"
-                                className="py-1 block"
-                                onClick={() => setMobileOpen(false)}
-                            >
-                                Lojistik
-                            </Link>
-                            <Link
-                                href="#"
-                                className="py-1 block"
-                                onClick={() => setMobileOpen(false)}
-                            >
-                                Danışmanlık
+                                View All Products
                             </Link>
                         </div>
                     </details>
 
                     <details className="menu-item-ios group border-b border-gray-100">
                         <summary className="cursor-pointer py-3 flex justify-between items-center list-none">
-                            Kaynaklar
+                            Services
                             <svg
                                 className="w-4 h-4 transition-transform group-open:rotate-180"
                                 fill="none"
@@ -154,29 +147,33 @@ export const MobileMenu = ({
                             </svg>
                         </summary>
                         <div className="ml-3 mb-2 flex flex-col gap-2 text-base text-muted-foreground">
-                            <Link
-                                href="/katalog"
-                                className="py-1 block"
-                                onClick={() => setMobileOpen(false)}
-                            >
-                                Ürün Kataloğu
-                            </Link>
-                            <Link
-                                href="/dokumanlar"
-                                className="py-1 block"
-                                onClick={() => setMobileOpen(false)}
-                            >
-                                Teknik Dökümanlar
-                            </Link>
+                            {serviceItems.map((item) => (
+                                <Link
+                                    key={item.href}
+                                    href={item.href}
+                                    className="py-1 block"
+                                    onClick={() => setMobileOpen(false)}
+                                >
+                                    {item.title}
+                                </Link>
+                            ))}
                         </div>
                     </details>
+
+                    <Link
+                        className="menu-item-ios py-2 border-b border-gray-100"
+                        href="/catalogs"
+                        onClick={() => setMobileOpen(false)}
+                    >
+                        Catalogs
+                    </Link>
 
                     <Link
                         className="menu-item-ios py-2 border-b border-gray-100"
                         href="/contact"
                         onClick={() => setMobileOpen(false)}
                     >
-                        İletişim
+                        Contact
                     </Link>
                 </nav>
             </div>

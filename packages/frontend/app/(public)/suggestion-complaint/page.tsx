@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { SuggestionForm } from "@/features/public/suggestion/components/SuggestionForm";
 
 export const metadata: Metadata = {
-    title: "Öneri & Şikayet | Ceyhunlar Plastik",
+    title: "Suggestion & Complaint",
     description:
-        "Ceyhunlar Plastik öneri ve şikayet formu. Görüşlerinizi bizimle paylaşın.",
+        "EAC Components suggestion and complaint form. Share your feedback with us.",
 };
 
 export default function SuggestionPage() {

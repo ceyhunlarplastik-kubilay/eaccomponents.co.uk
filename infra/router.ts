@@ -27,4 +27,6 @@ export const appRouter =
 
 if (appRouter) {
     appRouter.routeBucket("/categories", publicBucket);
+    appRouter.routeBucket("/products", publicBucket);
+    // appRouter.routeBucket("/catalogs", publicBucket);
 }

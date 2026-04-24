@@ -68,7 +68,6 @@ export function CategoryAssetManager({
 
                 <AssetPreviewPanel
                     asset={selectedAsset}
-                    refetchCategory={refetchCategory}
                 />
 
             </div>

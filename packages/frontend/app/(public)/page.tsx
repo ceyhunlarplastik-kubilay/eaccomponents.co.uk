@@ -4,9 +4,9 @@ import { ServicesSection } from "@/components/home/ServicesSection";
 import { ProductsSection } from "@/components/home/ProductsMarquee";
 import { QualitySection } from "@/components/home/QualitySection";
 import { ProcessAndContactSection } from "@/components/home/ProcessAndContactSection";
-import { Enviroment } from "@/components/home/Enviroment";
+// import { Enviroment } from "@/components/home/Enviroment";
 import { HomeToasts } from "@/components/home/HomeToasts";
-import ProductAssistantModal from "@/components/home/ProductAssistantModal"
+// import ProductAssistantModal from "@/components/home/ProductAssistantModal"
 // import { getAttributesForFilter } from "@/features/admin/productAttributes/server/getAttributesForFilter"
 import { getAttributesForFilter } from "@/features/public/productAttributes/server/getAttributesForFilter"
 
@@ -34,7 +34,7 @@ export default async function Home({
                 <QualitySection />
                 <ProcessAndContactSection />
                 {/* <Enviroment /> */}
-                <ProductAssistantModal attributes={attributes} />
+                {/* <ProductAssistantModal attributes={attributes} /> */}
             </main>
         </div>
     );

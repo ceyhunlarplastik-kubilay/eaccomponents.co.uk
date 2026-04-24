@@ -161,6 +161,7 @@ export function CategoryCreateForm({ onCreated }: Props) {
                     <option value="PRIMARY">Primary</option>
                     <option value="ANIMATION">Animation</option>
                     <option value="GALLERY">Gallery</option>
+                    <option value="CATALOG_COVER">Catalog Cover</option>
                 </select>
 
                 <Input
