@@ -10,8 +10,8 @@ export default $config({
     };
   },
   async run() {
-    const storage = await import("./infra/storage");
-    const { DATABASE_URL, rds } = await import("./infra/db");
+    await import("./infra/storage");
+    await import("./infra/db");
     await import("./infra/PublicApi");
     await import("./infra/ProtectedApi");
     await import("./infra/AdminApi");
@@ -21,6 +21,6 @@ export default $config({
     /* return {
       MyBucket: storage.bucket.name,
     }; */
-    return { DATABASE_URL, rdsId: rds.id };
+    return {};
   },
 });

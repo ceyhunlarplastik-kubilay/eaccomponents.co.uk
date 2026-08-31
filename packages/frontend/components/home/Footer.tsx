@@ -164,7 +164,8 @@ export function Footer() {
                             {categories.map((category) => (
                                 <li key={category.id}>
                                     <Link
-                                        href={`/product-category/${category.slug}`}
+                                        // href={`/product-category/${category.slug}`}
+                                        href="/products"
                                         className="flex items-center justify-center gap-2 lg:justify-start hover:text-[var(--color-brand-blue)] transition"
                                     >
                                         {/* CODE */}
@@ -198,11 +199,13 @@ export function Footer() {
                         <ul className="space-y-2 text-white/70">
                             <li className="flex items-center justify-center lg:justify-start gap-2">
                                 <Phone className="h-3.5 w-3.5 text-[var(--color-brand)]" />
-                                (0 232) 700 29 46
+                                {/* (0 232) 700 29 46 */}
+                                +44 (0) 7876 730554
                             </li>
                             <li className="flex items-center justify-center lg:justify-start gap-2">
                                 <Phone className="h-3.5 w-3.5 text-[var(--color-brand)]" />
-                                (0 553) 060 29 46
+                                {/* (0 553) 060 29 46 */}
+                                +44 (0) 7876 730554
                             </li>
                             <li className="flex items-center justify-center lg:justify-start gap-2">
                                 <ProductRequestDialog />

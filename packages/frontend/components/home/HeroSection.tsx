@@ -32,16 +32,16 @@ export function HeroSection() {
             {/* HERO CONTENT — takes remaining space */}
             <div className="flex-1 min-h-0 flex items-center">
                 <div className="mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-10 xl:px-12 py-10 lg:py-0">
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 xl:gap-20 items-center">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 xl:gap-20 items-center">
                         {/* LEFT — Text */}
                         <div>
-                            <h1 className="text-4xl sm:text-5xl xl:text-6xl font-bold tracking-tight leading-tight">
+                            <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold tracking-tight leading-[1.1]">
                                 <span className="inline-flex items-baseline gap-3">
                                     {/* <span>Global</span> */}
 
                                     {/* Animated word container */}
                                     {/* <span className="relative inline-block min-w-[11ch] overflow-hidden text-brand align-bottom"> */}
-                                    <span className="relative inline-block w-[22ch] overflow-hidden text-[var(--color-brand-blue)] align-bottom">
+                                    <span className="relative inline-block w-[15ch] sm:w-[18ch] lg:w-[22ch] overflow-hidden text-[var(--color-brand-blue)] align-bottom">
                                         <span className="invisible" aria-hidden="true">
                                             {WORDS[index]}
                                         </span>
@@ -67,7 +67,7 @@ export function HeroSection() {
                                 initial={{ opacity: 0, y: 16 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.4 }}
-                                className="mt-6 max-w-xl text-base sm:text-lg text-muted-foreground"
+                                className="mt-5 sm:mt-6 max-w-xl text-sm sm:text-base lg:text-lg text-muted-foreground"
                             >
                                 With <span className="font-semibold text-dark-gray">35,000+ product</span> varieties and presence in <span className="font-semibold text-dark-gray">44 countries</span>, join our distributor network to elevate your business.
                             </motion.p>
@@ -76,16 +76,16 @@ export function HeroSection() {
                                 initial={{ opacity: 0, y: 16 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.6 }}
-                                className="mt-10 flex flex-wrap gap-4"
+                                className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4"
                             >
-                                <Button asChild variant="brand" size="lg">
+                                <Button asChild variant="brand" size="lg" className="w-full sm:w-auto">
                                     {/* <Link href="/urunler/filtre"> */}
                                     <Link href="/products">
                                         View Products
                                     </Link>
                                 </Button>
 
-                                <Button asChild variant="outline" size="lg">
+                                <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">
                                     <Link href="/contact">
                                         Get a Quote
                                     </Link>
@@ -98,12 +98,12 @@ export function HeroSection() {
                             initial={{ opacity: 0, scale: 0.96 }}
                             animate={{ opacity: 1, scale: 1 }}
                             transition={{ delay: 0.3 }}
-                            className="relative"
+                            className="relative order-first lg:order-none"
                         >
                             <div
                                 className="
                                     relative w-full overflow-hidden rounded-2xl shadow-xl
-                                    aspect-[4/5]
+                                    aspect-[5/4] sm:aspect-[4/5]
                                     lg:aspect-auto
                                     lg:h-[min(60vh,520px)]
                                     xl:h-[min(64vh,580px)]

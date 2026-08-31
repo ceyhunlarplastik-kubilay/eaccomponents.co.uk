@@ -1,5 +1,5 @@
 import config from "../config";
-import { vpc, rds } from "./db";
+import { databaseUrl } from "./db";
 import { userPool, userPoolClient } from "./cognito";
 
 const folderPrefix = 'packages/functions/src/ProtectedApi/functions';
@@ -44,8 +44,7 @@ const defaultRouteOptions: Omit<sst.aws.FunctionArgs, 'handler'> = {
       }
     ] */
     runtime: 'nodejs22.x',
-    vpc: vpc,
-    link: [rds],
+    link: [databaseUrl],
 }
 
 // 🔁 reusable auth config

@@ -73,7 +73,8 @@ export function ProductsSection() {
                             <MarqueeItem
                                 key={`row1-${item.id}`}
                                 item={{
-                                    href: `/product-category/${item.slug}`,
+                                    // href: `/product-category/${item.slug}`,
+                                    href: "/products",
                                     title: item.name,
                                     src: item.primary,
                                     animatedSrc: item.animation,
@@ -88,7 +89,8 @@ export function ProductsSection() {
                             <MarqueeItem
                                 key={`row2-${item.id}`}
                                 item={{
-                                    href: `/product-category/${item.slug}`,
+                                    // href: `/product-category/${item.slug}`,
+                                    href: "/products",
                                     title: item.name,
                                     src: item.primary,
                                     animatedSrc: item.animation,
@@ -103,7 +105,8 @@ export function ProductsSection() {
                             <MarqueeItem
                                 key={`row3-${item.id}`}
                                 item={{
-                                    href: `/product-category/${item.slug}`,
+                                    // href: `/product-category/${item.slug}`,
+                                    href: "/products",
                                     title: item.name,
                                     src: item.primary,
                                     animatedSrc: item.animation,

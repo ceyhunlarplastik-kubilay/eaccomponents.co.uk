@@ -97,7 +97,7 @@ export default function AboutExperience() {
                             </Link>
                         </Button>
 
-                        <Button
+                        {/* <Button
                             asChild
                             size="lg"
                             className="bg-[var(--color-brand-blue)] text-white hover:brightness-90 w-full sm:w-auto"
@@ -105,7 +105,7 @@ export default function AboutExperience() {
                             <Link href="/subsidiaries">
                                 Subsidiaries
                             </Link>
-                        </Button>
+                        </Button> */}
                     </div>
                 </motion.div>
             </div>

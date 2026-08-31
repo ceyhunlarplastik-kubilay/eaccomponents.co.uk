@@ -1,6 +1,6 @@
 # Ceyhunlar Plastik — SST v3 Monorepo
 
-An SST v3 monorepo application built with AWS Lambda, API Gateway V2, Cognito, RDS Postgres (via Prisma), and a VPC. [Learn more about SST monorepos](https://sst.dev/docs/set-up-a-monorepo).
+An SST v3 monorepo application built with AWS Lambda, API Gateway V2, Cognito, and [Neon](https://neon.tech) serverless Postgres (via Prisma). No VPC — Lambdas reach Neon directly over TLS. [Learn more about SST monorepos](https://sst.dev/docs/set-up-a-monorepo).
 
 ---
 
@@ -18,7 +18,7 @@ The `infra/` directory splits AWS infrastructure into logical files:
 
 | File | Description |
 |---|---|
-| `infra/db.ts` | VPC, RDS Postgres (with RDS Proxy), Prisma DevCommand |
+| `infra/db.ts` | Neon connection-string secrets (`DatabaseUrl`, `DirectDatabaseUrl`), Prisma DevCommand |
 | `infra/cognito.ts` | Cognito User Pool, Groups (owner/admin/user), OAuth client |
 | `infra/AdminApi.ts` | Admin API Gateway (JWT-protected) |
 | `infra/PublicApi.ts` | Public-facing API |
@@ -29,25 +29,41 @@ The `infra/` directory splits AWS infrastructure into logical files:
 
 ## Prerequisites
 
-- Node.js (see `.nvmrc`)
+- Node.js v24.19.0 (see `.nvmrc` — run `nvm use`)
 - AWS CLI configured with a named profile (e.g. `eac-prod`)
-- Docker (for local Postgres)
-- `sudo npx sst tunnel install` (once, for deployed stage DB access)
+- A [Neon](https://neon.tech) account with a project/branch per stage
+- `psql` / `pg_dump` / `pg_restore` (only for the one-time prod data migration)
 
 ---
 
 ## Environment Variables
 
-Set the following in the **root `.env`** file (not `packages/core/.env`):
+Set the following in the **root `.env`** file:
 
 ```bash
 AWS_REGION="eu-west-1"
 HOSTED_ZONE_ID="your-route53-hosted-zone-id"
 DOMAIN="yourdomain.com"
-RDS_PASSWORD="your-strong-rds-password"
 ```
 
-> The `packages/core/.env` file is **only used by Prisma CLI locally** (pointing to Docker Postgres). It is ignored in deployed stages — Lambda gets `DATABASE_URL` injected by SST automatically.
+Database connection strings are **not** env vars — they are SST secrets, set per stage:
+
+```bash
+# DatabaseUrl       → Neon POOLED (PgBouncer) URL — used by Lambda at runtime
+# DirectDatabaseUrl → Neon DIRECT (unpooled) URL — used by the Prisma CLI
+
+npx sst secret set DatabaseUrl       "postgresql://…-pooler.…/neondb?sslmode=require" --stage prod
+npx sst secret set DirectDatabaseUrl "postgresql://….…/neondb?sslmode=require"        --stage prod
+
+npx sst secret set DatabaseUrl       "<dev pooled>" --stage dev
+npx sst secret set DirectDatabaseUrl "<dev direct>" --stage dev
+
+# Fallback applied to every stage without an explicit value (personal `sst dev` stages)
+npx sst secret set DatabaseUrl       "<dev pooled>" --fallback
+npx sst secret set DirectDatabaseUrl "<dev direct>" --fallback
+```
+
+> `packages/core/.env` is only read by the Prisma CLI when run **outside** `sst shell`. Inside `sst shell --target Prisma`, SST injects `DATABASE_URL` from the stage's `DirectDatabaseUrl` secret.
 
 ---
 
@@ -59,27 +75,17 @@ RDS_PASSWORD="your-strong-rds-password"
 npm install
 ```
 
-### 2. Start Docker Postgres
+### 2. Point your stage at Neon
 
-Make sure Docker is running and a local Postgres container is up on `localhost:5432` with:
-- user: `postgres`
-- password: `password`
-- database: `local`
-
-This matches the `dev` block in `infra/db.ts`.
-
-### 3. Run migrations locally
+Personal stages use Neon too. Either set the shared fallback once (see **Environment Variables**),
+or give your stage its own Neon branch:
 
 ```bash
-cd packages/core
-npx prisma migrate dev --name <migration-name>
-npx prisma generate
-cd ../..
+npx sst secret set DatabaseUrl       "<your branch pooled url>" --stage <your-stage>
+npx sst secret set DirectDatabaseUrl "<your branch direct url>" --stage <your-stage>
 ```
 
-> You do **not** need `sst tunnel` locally — SST uses the `dev` config in `db.ts` which points directly to your local Docker Postgres.
-
-### 4. Start the dev server
+### 3. Start the dev server
 
 ```bash
 export AWS_PROFILE=eac-prod
@@ -88,15 +94,22 @@ npx sst dev --stage kubi
 
 > Replace `kubi` with your own personal stage name. Each developer uses their own stage to avoid conflicts.
 
-### 5. (Optional) Open Prisma Studio locally
-
-Prisma Studio is defined as a `DevCommand` in `infra/db.ts`. While `sst dev` is running:
+### 4. Run migrations
 
 ```bash
-# In a new terminal:
-npx sst shell --target Prisma
-# Then in that shell:
-cd packages/core && npx prisma studio
+npx sst shell --stage kubi --target Prisma -- bash -lc "cd packages/core && npx prisma migrate dev --name <migration-name>"
+npx sst shell --stage kubi --target Prisma -- bash -lc "cd packages/core && npx prisma generate"
+```
+
+> No `sst tunnel` needed — Neon is reached over the public internet. `--target Prisma`
+> injects `DATABASE_URL` = your stage's `DirectDatabaseUrl` secret.
+
+### 5. (Optional) Open Prisma Studio
+
+While `sst dev` is running, in a new terminal:
+
+```bash
+npx sst shell --stage kubi --target Prisma -- bash -lc "cd packages/core && npx prisma studio"
 ```
 
 ---
@@ -121,41 +134,55 @@ npx sst deploy --stage test-1
 
 ## Database Migrations on a Deployed Stage
 
-Because RDS runs inside a private VPC, you must open an SST tunnel before running Prisma CLI commands against a deployed stage.
+Neon is public — no tunnel. `--target Prisma` injects `DATABASE_URL` = the stage's `DirectDatabaseUrl` secret.
 
-### Step 1 — Install the tunnel (once, requires sudo)
-
-```bash
-sudo npx sst tunnel install
-```
-
-### Step 2 — Open the tunnel (keep this terminal running)
+### Run migrations
 
 ```bash
-npx sst tunnel --stage test-1
-```
-
-> This requires `bastion: true` on the VPC (already configured in `infra/db.ts`).
-
-### Step 3 — Run migrations (in a new terminal)
-
-```bash
-npx sst shell --stage test-1 --target Prisma -- bash -lc "cd packages/core && npx prisma migrate deploy"
+npx sst shell --stage dev --target Prisma -- bash -lc "cd packages/core && npx prisma migrate deploy"
 ```
 
 > Use `migrate deploy` (not `migrate dev`) for deployed stages. It applies existing migration files without resetting or creating new ones.
 
-### Step 4 — (Optional) Open Prisma Studio against the deployed DB
+### (Optional) Prisma Studio against the deployed DB
 
 ```bash
-# Terminal 1: tunnel must be running
-npx sst tunnel --stage test-1
-
-# Terminal 2: open a shell with the RDS DATABASE_URL
-npx sst shell --stage test-1 --target Prisma
-# Inside the shell:
-cd packages/core && npx prisma studio
+npx sst shell --stage dev --target Prisma -- bash -lc "cd packages/core && npx prisma studio"
 ```
+
+---
+
+## Migrating prod data from RDS to Neon (one-time)
+
+Run this **before** deploying the Neon changes to `prod`, while the RDS instance still exists.
+
+```bash
+# 1. Create a Neon project + `prod` branch; copy its pooled + direct URLs.
+
+# 2. Dump the current prod RDS (needs the tunnel — check out the pre-Neon commit first):
+sudo npx sst tunnel install            # once
+npx sst tunnel --stage prod            # keep running
+#   in another terminal:
+RDS_URL=$(npx sst shell --stage prod --target Prisma -- bash -lc 'echo "$DATABASE_URL"')
+pg_dump "$RDS_URL" --no-owner --no-privileges -Fc -f prod.dump
+
+# 3. Restore into Neon (DIRECT url):
+pg_restore --no-owner --no-privileges --clean --if-exists -d "<NEON_PROD_DIRECT_URL>" prod.dump
+#   The _prisma_migrations table is copied too, so `migrate deploy` becomes a no-op.
+
+# 4. Set the secrets (see Environment Variables), then deploy:
+#      - a throwaway stage first to smoke-test,
+#      - then `dev`, then `prod`.
+```
+
+**prod cutover caveats:**
+
+- `protect: true` on `prod` can block a deploy that removes protected resources — temporarily
+  disable `protect` in `sst.config.ts` for the cutover deploy, then re-enable it.
+- App-level `removal: "retain"` means the prod RDS instance + VPC + NAT/bastion are **left
+  orphaned** in AWS after the deploy. Delete them by hand from the console to stop billing
+  (RDS instance, NAT gateway/EC2, Elastic IP, VPC, bastion).
+- `dev` uses `removal: "remove"`, so its RDS + VPC are torn down automatically on deploy.
 
 ---
 
@@ -202,7 +229,7 @@ Authentication is managed via **AWS Cognito** (`infra/cognito.ts`).
 
 ### Post-Confirmation Trigger
 
-When a user confirms their email (`PostConfirmation_ConfirmSignUp`), a Lambda trigger (`postConfirmation.ts`) automatically creates a `User` record in the RDS database:
+When a user confirms their email (`PostConfirmation_ConfirmSignUp`), a Lambda trigger (`postConfirmation.ts`) automatically creates a `User` record in the database:
 
 ```
 Cognito confirm email
@@ -211,7 +238,7 @@ Cognito confirm email
       → If not: create User in DB with email, identifier, groups: ["user"]
 ```
 
-The trigger runs inside the VPC and is linked to RDS.
+The trigger is linked to the `DatabaseUrl` secret and connects to Neon directly.
 
 ---
 
@@ -356,12 +383,11 @@ Variant codes follow the format: **`{ProductCode}.{SupplierCode}.{VersionCode}.{
 - Config: `packages/core/prisma.config.ts`
 - Generated client: `packages/core/prisma/generated/prisma/`
 
-After any schema change, run locally:
+After any schema change, run against your stage:
 
 ```bash
-cd packages/core
-npx prisma migrate dev --name describe-your-change
-npx prisma generate
+npx sst shell --stage <stage> --target Prisma -- bash -lc "cd packages/core && npx prisma migrate dev --name describe-your-change"
+npx sst shell --stage <stage> --target Prisma -- bash -lc "cd packages/core && npx prisma generate"
 ```
 
 For a deployed stage, use `migrate deploy` via `sst shell --target Prisma` as described above.

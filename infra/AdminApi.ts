@@ -1,5 +1,5 @@
 import config from "../config";
-import { vpc, rds } from "./db";
+import { databaseUrl } from "./db";
 import { userPool, userPoolClient } from "./cognito";
 import { publicBucket } from "./storage";
 
@@ -95,8 +95,7 @@ const jwtAuthorizer = adminApi.addAuthorizer({
  * ------------------------ */
 const defaultRouteOptions: Omit<sst.aws.FunctionArgs, "handler"> = {
     runtime: "nodejs22.x",
-    vpc: vpc,
-    link: [rds, userPool, publicBucket],
+    link: [databaseUrl, userPool, publicBucket],
     environment: {
         BUCKET_NAME: publicBucket.name,
         ASSET_PUBLIC_BASE_URL:

@@ -39,7 +39,7 @@ export const MobileMenu = ({
             >
                 {/* CLOSE BUTTON */}
                 <div className="flex items-center justify-between p-5 border-b">
-                    <span className="text-lg font-semibold">Menü</span>
+                    <span className="text-lg font-semibold">Menu</span>
                     <button
                         onClick={() => setMobileOpen(false)}
                         className="p-2 rounded-full bg-gray-200/60 hover:bg-gray-300 transition"
@@ -112,7 +112,8 @@ export const MobileMenu = ({
                                 <Link
                                     key={category.id}
                                     className="menu-subitem-ios py-1 block"
-                                    href={`/product-category/${category.slug}`}
+                                    // href={`/product-category/${category.slug}`}
+                                    href="/products"
                                     onClick={() => setMobileOpen(false)}
                                 >
                                     <span className="text-neutral-500">{category.code}.</span>{" "}

@@ -18,10 +18,10 @@ import { CatalogRequestDialog } from "@/components/dialogs/CatalogRequestDialog"
 export function TopBar() {
     return (
         <div className="w-full bg-neutral-100 border-b text-[12px] text-neutral-700">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 h-[34px] flex items-center justify-between">
+            <div className="max-w-7xl mx-auto px-3 sm:px-6 py-2 md:py-0 md:h-[34px] flex flex-col md:flex-row md:items-center md:justify-between gap-2 md:gap-0">
 
                 {/* LEFT */}
-                <div className="flex items-center gap-5">
+                <div className="flex items-center justify-between md:justify-start gap-4">
 
                     {/* SOCIAL */}
                     <div className="flex items-center gap-3 text-neutral-500">
@@ -59,7 +59,7 @@ export function TopBar() {
                     </div>
 
                     {/* PHONES */}
-                    <div className="hidden md:flex items-center gap-4">
+                    <div className="flex items-center gap-3 md:gap-4 text-[11px] sm:text-[12px]">
 
                         {/* FIXED PHONE */}
                         <Link
@@ -67,10 +67,10 @@ export function TopBar() {
                             className="link-underline flex items-center gap-2 hover:text-[var(--color-brand)]"
                         >
                             <Phone size={14} />
-                            +44 (0) 7876 730554
+                            <span className="hidden sm:inline">+44 (0) 7876 730554</span>
                         </Link>
 
-                        <div className="w-px h-3 bg-neutral-300" />
+                        <div className="hidden sm:block w-px h-3 bg-neutral-300" />
 
                         {/* WHATSAPP */}
                         <Link
@@ -79,7 +79,7 @@ export function TopBar() {
                             className="link-underline flex items-center gap-2 hover:text-[var(--color-brand)]"
                         >
                             <SiWhatsapp size={14} className="text-green-600" />
-                            +44 (0) 7876 730554
+                            <span className="hidden sm:inline">+44 (0) 7876 730554</span>
                         </Link>
 
                     </div>
@@ -87,7 +87,7 @@ export function TopBar() {
                 </div>
 
                 {/* RIGHT */}
-                <div className="flex items-center gap-6">
+                <div className="flex items-center justify-end gap-4 sm:gap-6">
 
                     <div className="flex items-center gap-1 text-black">
                         <PackageSearch className="w-3.5 h-3.5" />

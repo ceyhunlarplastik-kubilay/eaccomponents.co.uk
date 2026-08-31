@@ -6,6 +6,14 @@
 
 declare module "sst" {
   export interface Resource {
+    "DatabaseUrl": {
+      "type": "sst.sst.Secret"
+      "value": string
+    }
+    "DirectDatabaseUrl": {
+      "type": "sst.sst.Secret"
+      "value": string
+    }
     "EAC-Frontend": {
       "type": "sst.aws.Nextjs"
       "url": string
@@ -38,18 +46,6 @@ declare module "sst" {
     "EACWebBucket": {
       "name": string
       "type": "sst.aws.Bucket"
-    }
-    "Postgres": {
-      "database": string
-      "host": string
-      "password": string
-      "port": number
-      "type": "sst.aws.Postgres"
-      "username": string
-    }
-    "Vpc": {
-      "bastion": string
-      "type": "sst.aws.Vpc"
     }
   }
 }

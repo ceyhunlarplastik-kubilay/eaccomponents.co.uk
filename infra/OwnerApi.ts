@@ -1,5 +1,5 @@
 import config from "../config";
-import { vpc, rds } from "./db";
+import { databaseUrl } from "./db";
 import { userPool, userPoolClient } from "./cognito";
 
 const folderPrefix = "packages/functions/src/OwnerApi/functions";
@@ -40,8 +40,7 @@ const jwtAuthorizer = ownerApi.addAuthorizer({
  * ------------------------ */
 const defaultRouteOptions: Omit<sst.aws.FunctionArgs, "handler"> = {
     runtime: "nodejs22.x",
-    vpc: vpc,
-    link: [rds, userPool],
+    link: [databaseUrl, userPool],
 };
 
 // 🔁 reusable auth config

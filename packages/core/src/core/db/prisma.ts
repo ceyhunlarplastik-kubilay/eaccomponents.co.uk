@@ -2,14 +2,8 @@ import { Resource } from "sst";
 import { PrismaClient } from "../../../prisma/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 
-const connectionString =
-    `postgresql://${Resource.Postgres.username}` +
-    `:${Resource.Postgres.password}` +
-    `@${Resource.Postgres.host}` +
-    `:${Resource.Postgres.port}` +
-    `/${Resource.Postgres.database}`;
-
-const adapter = new PrismaPg({ connectionString });
+// Neon POOLED (PgBouncer) connection string, injected by SST as the `DatabaseUrl` secret.
+const adapter = new PrismaPg({ connectionString: Resource.DatabaseUrl.value });
 
 declare global {
     var __prisma: PrismaClient | undefined;

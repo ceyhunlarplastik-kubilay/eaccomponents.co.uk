@@ -5,7 +5,7 @@
     "packages/*"
   ],
   "engines": {
-    "node": ">=22 <23"
+    "node": ">=24"
   },
   "scripts": {
     "dev:local": "npx sst dev --stage $LOCAL_STAGE",
@@ -16,7 +16,7 @@
     "remove:prod": "npx sst remove --stage prod"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.0",
+    "@tsconfig/node24": "^24.0.0",
     "typescript": "^5"
   },
   "dependencies": {

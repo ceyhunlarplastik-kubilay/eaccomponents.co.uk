@@ -34,10 +34,17 @@ export const metadata: Metadata = {
     siteName: "EAC Components",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/parts.png",
+        alt: "EAC Components",
+      },
+    ],
   },
 
   twitter: {
     card: "summary_large_image",
+    images: ["/parts.png"],
   },
   icons: {
     icon: [

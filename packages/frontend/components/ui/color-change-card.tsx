@@ -120,7 +120,7 @@ function ServiceCard({
                     src={image}
                     alt={title}
                     fill
-                    className="object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
                     sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
                     priority={priority}
                 />

@@ -28,7 +28,7 @@ export default async function Home({
             {/* <main className="[padding-top:var(--navbar-height)] max-w-8xl mx-auto"> */}
             <main className="max-w-8xl mx-auto">
                 <HeroSection />
-                <AboutSection />
+                {/* <AboutSection /> */}
                 <ServicesSection />
                 <ProductsSection />
                 <QualitySection />

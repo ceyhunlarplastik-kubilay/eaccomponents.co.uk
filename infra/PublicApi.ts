@@ -1,5 +1,5 @@
 import config from "../config";
-import { vpc, rds } from "./db";
+import { databaseUrl } from "./db";
 import { publicBucket } from "./storage";
 const folderPrefix = 'packages/functions/src/PublicApi/functions';
 
@@ -40,8 +40,7 @@ const defaultOptions: Omit<sst.aws.FunctionArgs, 'handler'> = {
       }
     ] */
     runtime: 'nodejs22.x',
-    vpc: vpc,
-    link: [rds],
+    link: [databaseUrl],
     environment: {
         ASSET_PUBLIC_BASE_URL:
             $app.stage === "prod"

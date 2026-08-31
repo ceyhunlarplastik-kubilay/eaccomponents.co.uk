@@ -27,6 +27,7 @@ export const appRouter =
 
 if (appRouter) {
     appRouter.routeBucket("/categories", publicBucket);
-    appRouter.routeBucket("/products", publicBucket);
+    // NOTE: Do not route `/products` to bucket. It conflicts with Next.js page route `/products`.
+    // Product/category assets are served from `cdn.<domain>` via ASSET_PUBLIC_BASE_URL.
     // appRouter.routeBucket("/catalogs", publicBucket);
 }

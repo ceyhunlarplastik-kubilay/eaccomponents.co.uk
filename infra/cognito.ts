@@ -1,5 +1,5 @@
 import config from "../config";
-import { vpc, rds } from "./db";
+import { databaseUrl } from "./db";
 
 const isPermanentStage = ['prod', 'dev'].includes($app.stage);
 
@@ -30,9 +30,8 @@ const userPool = new sst.aws.CognitoUserPool('EACUserPool', {
     triggers: {
         postConfirmation: {
             handler: `${folderPrefix}/triggers/postConfirmation.handler`,
-            runtime: 'nodejs20.x',
-            vpc: vpc,
-            link: [rds],
+            runtime: 'nodejs22.x',
+            link: [databaseUrl],
         }
     }
 })

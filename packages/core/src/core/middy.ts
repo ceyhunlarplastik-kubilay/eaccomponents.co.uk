@@ -57,7 +57,7 @@ export const lambdaHandler = <TResponse = unknown>(
      * ------------------------ */
     chain.use(
         httpContentNegotiation({
-            availableLanguages: ["tr-TR", "en-US"],
+            availableLanguages: ["en-US"],
             availableMediaTypes: ["application/json"],
         }),
     )

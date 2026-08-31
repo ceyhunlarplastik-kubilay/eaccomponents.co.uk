@@ -298,7 +298,7 @@ export function ProductsTable({
                                         <TableCell>
                                             <span className="text-xs text-neutral-500">
                                                 {new Date(product.createdAt)
-                                                    .toLocaleDateString("tr-TR")}
+                                                    .toLocaleDateString("en-US")}
                                             </span>
                                         </TableCell>
                                         <TableCell className="text-right">

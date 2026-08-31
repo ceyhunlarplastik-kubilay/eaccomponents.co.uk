@@ -92,7 +92,8 @@ const GlowCard: React.FC<GlowCardProps> = ({
 
       border: "var(--border-size) solid var(--backup-border)",
       position: "relative",
-      touchAction: "none",
+      // Allow vertical scrolling on touch devices while preserving pointer interactions.
+      touchAction: "pan-y",
     };
 
     if (width !== undefined) {
